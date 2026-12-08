@@ -1,91 +1,105 @@
 h1 {
-   color: #EBFCFB;
+      color: #EBFCFB;
   font-size: 18px;
-     text-align: center;
-   padding: 8px
-
+  text-align: center;
+  padding: 8px;
 }
 h2 {
-    color: #EBFCFB;
-     font-size: 14px;
-   text-align: center;
-   padding: 2px
-
+   color: #EBFCFB;
+  font-size: 14px;
+  text-align: center;
+  padding: 2px;
 }
+
 header {
-   background-color: #47266E;
-margin: 0;
-   padding: 1px
+           background-color: #47266E;
+  margin: 0;
+  padding: 1px;
 }
-
 
 body {
-   background-color: #BC9EC1;
-   margin: 0
-
+       background-color: #BC9EC1;
+  margin: 0;
 }
+
 .intro-title {
-   background-color: #47266E;
-   margin-left: 150px;
-   text-align: left;
-   font-size: 14px;
-   width: 180px;
-    border-radius: 10px;
-   padding: 5px;
+        background-color: #47266E;
+  margin-left: 150px;
+  text-align: left;
+  font-size: 14px;
+  width: 180px;
+  border-radius: 10px;
+        padding: 5px;
 }
 
 .intro-description {
- text-align: center;
-     font-size: 16px;
-   color: #EBFCFB
-
+  text-align: center;
+  font-size: 16px;
+  color: #EBFCFB;
 }
-/*importance scale w/ stars"/
+
+
+/* IMPORTANCE SCALE */
+
 .importance-scale {
-  background-color: #47266E;
+        background-color: #47266E;
   margin: 30px auto;
-     padding: 20px 12px;
+        padding: 20px 12px;
   max-width: 700px;
   border-radius: 8px;
-                 text-align: center;
+  text-align: center;
   box-sizing: border-box;
 }
 
 .scale-heading {
-    color: #EBFCFB;
-  font-size: 14px;
+            color: #EBFCFB;
+        font-size: 14px;
   letter-spacing: 4px;
   margin: 0 0 22px;
-  
-   
-   
 }
+
 .scale-items {
   display: flex;
   justify-content: space-around;
-    align-items: center;
+  align-items: center;
   gap: 5px;
 }
 
 .scale-item {
   flex: 1;
-      min-width: 0;
+  min-width: 0;
 }
 .scale-stars {
   color: #EBFCFB;
-        font-size: 16px;
+  font-size: 16px;
   letter-spacing: 2px;
   margin: 0 0 8px;
 }
 .scale-name {
   color: #DCCAE8;
-        font-size: 10px;
+  font-size: 10px;
   font-weight: bold;
   letter-spacing: 1px;
   margin: 0;
 }
-
-
-
-
-
+.scale-footer {
+  color: #BC9EC1;
+  font-size: 10px;
+  font-style: italic;
+  margin-top: 22px;
+  letter-spacing: 1px;
+}
+/*for phones fuss over later*/
+@media (max-width: 450px) {
+  .scale-items {
+    gap: 2px;
+  }
+   .scale-stars {
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+  .scale-name {
+    font-size: 8px;
+    letter-spacing: 0;
+  }
+}
