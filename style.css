@@ -127,7 +127,7 @@ font-size: 16px;
       padding: 10px
 }
 .story-card {
-background-colors: #47266E;
+background-color: #47266E;
       border: 1px solid #dccae8;
       border-radius: 8px;
       padding: 12px;
@@ -143,8 +143,9 @@ background-colors: #47266E;
       width: 90px;
       height: 112px;
       object-fit: cover;
-      border-radius; 5px;
+      border-radius: 5px;
       display: block
+}
 .story-content {
 
 min-width: 0;
