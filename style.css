@@ -29,6 +29,7 @@ body {
 .intro-title {
         background-color: #47266E;
   margin-left: 150px;
+      margin: 30px 0 0 150px;
   text-align: left;
   font-size: 10px;
   width: 180px;
