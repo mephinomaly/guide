@@ -98,6 +98,13 @@ body {
       margin-top: 22px;
       letter-spacing: 1px;
 }
+.section-divider {
+border: none;
+      height: 1px;
+      background-color: #47266E;
+      margin: 35px 40px
+
+}
 /*for phones fuss over later*/
 @media (max-width: 450px) {
   .scale-items {
