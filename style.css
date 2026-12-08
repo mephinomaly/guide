@@ -34,11 +34,14 @@ body {
 }
 .importance-scale {
 display: flex;
-   background-color: #47266E;
- width: 60px;
-   gap: 10px;
    justify-content: space-evenly
    
+}
+.importance-level {
+ background-color: #47266E;
+ width: 60px;
+   gap: 10px
+
 }
 
 
