@@ -14,11 +14,15 @@ h2 {
 }
 header {
    background-color: #47266E;
-margin: 0
+
 }
 
+
 body {
-   background-color: #A7B0CA}
+   background-color: #A7B0CA;
+   margin: 0
+
+}
 .intro-title {
    background-color: #47266E;
    margin-left: 150px;
