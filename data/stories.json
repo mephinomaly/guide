@@ -1,1 +1,20 @@
-
+[
+  {
+    "id": "crossroad",
+    "title": "Crossroad",
+    "era": "es!",
+    "storyType": "event",
+    "image": "./images/reicrossroadub.png",
+    "characters": ["rei", "keito"].
+    "summary": "yap",
+    "url": "null",
+    "season": null,
+    "importance": 5,
+    "keytakeaways": [
+      "first"
+      "second"
+      "third"
+    ],
+    "hoverImage": null
+  }
+]
