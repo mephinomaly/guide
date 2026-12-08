@@ -139,10 +139,16 @@ background-colors: #47266E;
       overflow: hidden;
       box-sizing: border-box;
 }
+.story-image {
+      width: 90px;
+      height: 112px;
+      object-fit: cover;
+      border-radius; 5px;
+      display: block
 .story-content {
 
-min-width: 0
-
+min-width: 0;
+overflow-wrap: break-word
 }
 
 .story-title {
