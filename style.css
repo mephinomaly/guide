@@ -13,9 +13,10 @@ body {
 .intro-title {
    background-color: #47266E;
    margin-left: 150px;
+   text-align: left;
    font-size: 14px;
-   width: 200px;
-   padding: 10px;
+   width: 180px;
+   padding: 5px;
 }
 
 
