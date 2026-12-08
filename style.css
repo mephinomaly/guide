@@ -167,13 +167,13 @@ overflow-wrap: break-word
 .story-characters {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
-      margin: 10px 0
+      gap: 5px;
+      margin: 8px 0
 }
 
 .story-characters img {
-      width: 32px;
-      height: 32px;
+      width: 25px;
+      height: 25px;
       object-fit: cover;
       border-radius: 50%;
       border: 1px solid #dccae8
@@ -182,25 +182,25 @@ overflow-wrap: break-word
 
 .story-summary {
      color: #EBFCFB;
-      font-size: 11px;
+      font-size: 10px;
       line-height: 1.5
 }
 .story-summary p {
            color: #EBFCFB;
-      margin-top: 5px
+      margin-top: 4px
 }
             .story-facts {
       grid-column: 1 / -1;
       border-top: 1px solid #BC9EC1;
-      padding-top: 10px;
+      padding-top: 8px;
       color: #EBFCFB;
-font-size: 11px;
+font-size: 10px;
       line-height: 1.5
 }
 
 .story-facts ul {
       color: #dccae8;
-      padding-left: 18px;
+      padding-left: 16px;
       margin-bottom: 0
 }
 
