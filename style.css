@@ -34,6 +34,23 @@ body {
    padding: 5px;
 }
 
+.intro-description {
+ text-align: center;
+     font-size: 16px;
+   color: #EBFCFB
+
+}
+/*importance scale w/ stars"/
+.importance-scale {
+  background-color: #47266E;
+  margin: 30px auto;
+     padding: 20px 12px;
+  max-width: 700px;
+  border-radius: 8px;
+                 text-align: center;
+  box-sizing: border-box;
+}
+
 .scale-heading {
     color: #EBFCFB;
   font-size: 14px;
@@ -68,14 +85,6 @@ body {
   margin: 0;
 }
 
-
-
-.intro-description {
- text-align: center;
-     font-size: 16px;
-   color: #EBFCFB
-
-}
 
 
 
