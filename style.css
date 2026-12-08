@@ -34,13 +34,28 @@ body {
    padding: 5px;
 }
 .importance-scale {
-display: flex;
-   justify-content: center;
-   gap: 15px;
-   padding: 5px;
+  background-color: #47266E;
+  margin: 30px auto;
+  padding: 20px 12px;
+  max-width: 700px;
+  border-radius: 8px;
+  text-align: center;
+  box-sizing: border-box;
+}
+.scale-heading {
+    color: #EBFCFB;
+  font-size: 14px;
+  letter-spacing: 4px;
+  margin: 0 0 22px;
   
    
    
+}
+.scale-items {
+  display: flex;
+  justify-content: space-around;
+    align-items: center;
+  gap: 5px;
 }
 .importance-name {
  background-color: #47266E;
@@ -56,14 +71,25 @@ display: flex;
    margin: 0
   
 }
-
-
-
-.importance-name {
- color: #EBFCFB;
- text-align: center;
-
+.scale-item {
+  flex: 1;
+      min-width: 0;
 }
+.scale-stars {
+  color: #EBFCFB;
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin: 0 0 8px;
+}
+.scale-name {
+  color: #DCCAE8;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+
 
 .intro-description {
  text-align: center;
