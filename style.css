@@ -119,6 +119,13 @@ font-size: 16px;
       letter-spacing: 4px;
       margin-bottom: 25px
 }
+.story-japanese-title {
+      color: #dccae8
+            font-size: 11px;
+      margin: -2px 0 8px;
+      letter-spacing: 1px;
+      font-weight: normal;
+}
 
 .story-grid {
       display: grid;
