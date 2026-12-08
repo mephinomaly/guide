@@ -32,6 +32,11 @@ body {
    width: 180px;
    padding: 5px;
 }
+.importance-scale {
+display: flex;
+   background-color: #47266E;
+ width: 60px
+}
 
 
 
