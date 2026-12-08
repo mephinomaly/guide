@@ -53,6 +53,12 @@ display: flex;
  text-align: center
 }
 
+.intro-description {
+ text-align: center
+     font-size: 16px
+   color: #EBFCFB
+
+}
 
 
 
