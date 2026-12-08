@@ -35,7 +35,7 @@ body {
 .importance-scale {
 display: flex;
    justify-content: center;
-   gap; 15px;
+   gap: 15px;
    padding: 5px
    
 }
