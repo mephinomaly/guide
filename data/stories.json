@@ -22,7 +22,8 @@
       "image": "./images/characters/undead/koga.png"
     }]
 }
-[
+
+   "stories": [
   {
     "id": "crossroad",
     "title": "Crossroad",
@@ -46,3 +47,5 @@
     "url": null
   }
 ]
+
+
