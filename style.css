@@ -52,7 +52,8 @@ display: flex;
 
 .importance-name {
  color: #EBFCFB;
- text-align: center
+ text-align: center;
+   padding: 5px
 }
 
 .intro-description {
