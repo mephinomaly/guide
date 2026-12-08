@@ -1,1 +1,116 @@
+function createElement(tag, className, text) {
+  const element = document.createElement(tag);
+
+  if (className) {
+    element.className = className;
+  }
+
+  if (text !== undefined) {
+    element.textContent = text;
+  }
+  return element;
+}
+function createStoryCard(story, charactersById) {
+  const card = createElement("article", "story-card");
+  const image = createElement("img", "story-image");
+  image.src = story.image;
+  image.alt = story.title + " artwork";
+  image.loading = "lazy";
+  card.appendChild(image);
+  const content = createElement("div", "story-content");
+  content.appendChild(
+    createElement("h3", "story-title", story.title)
+  );
+  const importance = Number(story.importance) || 0;
+
+  content.appendChild(
+    createElement(
+      "p",
+      "story-stars",
+      "⟡".repeat(Math.max(0, Math.min(5, importance)))
+    )
+  );
+  const characterContainer = createElement(
+    "div",
+    "story-characters"
+  );
+
+  (story.characters || []).forEach(characterId => {
+    const character = charactersById.get(characterId);
+    if (!character) {
+      console.warn("Character not found:", characterId);
+      return;
+    }
+    const icon = createElement("img");
+    icon.src = character.image;
+    icon.alt = character.name;
+    icon.title = character.name;
+    icon.loading = "lazy";
+
+    characterContainer.appendChild(icon);
+  });
+
+  content.appendChild(characterContainer);
+  const summary = createElement("div", "story-summary");
+  summary.appendChild(createElement("b", null, "Summary"));
+  summary.appendChild(
+    createElement("p", null, story.summary || "")
+  );
+
+  content.appendChild(summary);
+  card.appendChild(content);
+  if (Array.isArray(story.keyTakeaways) &&
+      story.keyTakeaways.length > 0) {
+
+    const facts = createElement("div", "story-facts");
+
+    facts.appendChild(
+      createElement("b", null, "Key Takeaways")
+    );
+    const list = createElement("ul");
+
+    story.keyTakeaways.forEach(point => {
+      list.appendChild(createElement("li", null, point));
+    });
+
+    facts.appendChild(list);
+    card.appendChild(facts);
+  }
+  return card;
+}
+async function loadStories() {
+  const grid = document.getElementById("story-grid");
+
+  try {
+    const response = await fetch("./data/stories.json");
+
+    if (!response.ok) {
+      throw new Error("Could not load stories.json: " + response.status);
+    }
+
+    const data = await response.json();
+    const charactersById = new Map(
+      (data.characters || []).map(character => [
+        character.id,
+        character
+      ])
+    );
+    grid.replaceChildren();
+    (data.stories || []).forEach(story => {
+      const card = createStoryCard(story, charactersById);
+      grid.appendChild(card);
+    });
+
+    if (grid.children.length === 0) {
+      grid.textContent = "No stories have been added yet.";
+    }
+
+  } catch (error) {
+    console.error(error);
+    grid.textContent =
+      "Couldn't load the stories. Please check stories.json.";
+  }
+}
+
+loadStories();
 
