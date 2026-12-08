@@ -28,6 +28,7 @@
     {
       "id": "crossroad",
       "title": "Crossroad",
+      "japanesetitle": "クロスロード",
       "era": "es!",
       "storyType": "event",
       "characters": [
