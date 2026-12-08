@@ -164,7 +164,24 @@ min-width: 0
            color: #EBFCFB;
       margin-top: 5px
 
+            .story-facts {
+      grid-columns: 1 / -1;
+      border-top: 1px solid #BC9EC1;
+      padding-top: 10px;
+      color: #EBFCFB;
+font-size: 11px;
+      line-height: 1.5
+}
 
+.story-facts ul {
+      color: #dccae8;
+      padding-left: 18px;
+      margin-bottom: 0
+}
+
+.story-facts li {
+ margin-bottom: 4px;
+}
 
 /*for phones fuss over later*/
 @media (max-width: 450px) {
