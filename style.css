@@ -105,6 +105,23 @@ border: none;
       margin: 35px 40px
 
 }
+
+.story-list {
+box-sizing: border-box;
+      max-width: 1100px;
+      margin: 35px auto;
+      padding: 15px
+
+}
+.list-heading {
+font-size: 16px;
+      text-align: center;
+      color: #47266E;
+      letter-spacing: 4px;
+      margin-bottom: 25px
+}
+
+
 /*for phones fuss over later*/
 @media (max-width: 450px) {
   .scale-items {
