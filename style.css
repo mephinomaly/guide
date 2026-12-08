@@ -94,7 +94,7 @@ body {
       font-size: 10px;
       font-style: italic;
       margin-top: 22px;
-      letter-spacing: 1px
+      letter-spacing: 1px;
 }
 /*for phones fuss over later*/
 @media (max-width: 450px) {
