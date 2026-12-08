@@ -1,4 +1,27 @@
-
+{ 
+  "characters": [
+    { 
+      "id": "rei",
+"name": "Rei Sakuma",
+"unit": "undead",
+"agency": "rhythm-link",
+"image": "./images/characters/undead/rei.png"
+    },
+    {
+      "id": "kaoru",
+      "name": "Kaoru Hakaze",
+      "unit": "undead",
+      "agency": "rhythm-link",
+      "image": "./images/characters/undead/kaoru.png"
+    },
+    {
+      "id": "koga",
+      "name": "Koga Oogami",
+      "unit": "undead",
+      "agency": "rhythm-link",
+      "image": "./images/characters/undead/koga.png"
+    }]
+}
 [
   {
     "id": "crossroad",
