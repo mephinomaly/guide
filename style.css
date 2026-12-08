@@ -28,7 +28,6 @@ body {
 
 .intro-title {
         background-color: #47266E;
-  margin-left: 150px;
       margin: 30px 0 0 150px;
   text-align: left;
   font-size: 10px;
@@ -127,11 +126,11 @@ font-size: 16px;
       gap: 20px;
 }
 .story-card {
-background-colours: #47266E;
+background-colors: #47266E;
       border-radius: 8px;
       padding: 12px;
       display: grid;
-      grid-template-columns: 110px minxmax(0,1fr);
+      grid-template-columns: 110px minmax(0,1fr);
       column-gap: 12px;
       row-gap: 12px;
       align-content: start;
@@ -163,9 +162,9 @@ min-width: 0
 .story-summary p {
            color: #EBFCFB;
       margin-top: 5px
-
+}
             .story-facts {
-      grid-columns: 1 / -1;
+      grid-column: 1 / -1;
       border-top: 1px solid #BC9EC1;
       padding-top: 10px;
       color: #EBFCFB;
