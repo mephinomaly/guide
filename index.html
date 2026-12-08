@@ -1,10 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <p>meow</p>
+  <title>rei sakuma</title>
 </head>
   <body>
-    guide
+    <h1>Rei Sakuma</h1>
+   <p>meow</p>
+    <script>
+        const savedTheme = localStorage.getItem("guide-theme");
+        if (savedTheme) {
+            document.documentElement.dataset.theme = savedTheme;
+        }
+    </script>
   </body>
 
 </html>
