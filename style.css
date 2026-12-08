@@ -196,3 +196,7 @@ font-size: 11px;
     letter-spacing: 0;
   }
 }
+@media (max-width: 750px) {
+      .story-grid {
+            grid-template-columns: 1fr;
+      }}
