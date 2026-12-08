@@ -1,11 +1,12 @@
-{ 
+
+{
   "characters": [
-    { 
+    {
       "id": "rei",
-"name": "Rei Sakuma",
-"unit": "undead",
-"agency": "rhythm-link",
-"image": "./images/characters/undead/rei.png"
+      "name": "Rei Sakuma",
+      "unit": "undead",
+      "agency": "rhythm-link",
+      "image": "./images/characters/undead/rei.png"
     },
     {
       "id": "kaoru",
@@ -20,32 +21,30 @@
       "unit": "undead",
       "agency": "rhythm-link",
       "image": "./images/characters/undead/koga.png"
-    }]
+    }
+  ],
+
+  "stories": [
+    {
+      "id": "crossroad",
+      "title": "Crossroad",
+      "era": "es!",
+      "storyType": "event",
+      "characters": [
+        "rei",
+        "keito"
+      ],
+      "season": "spring",
+      "importance": 5,
+      "summary": "yap",
+      "keyTakeaways": [
+        "first",
+        "second",
+        "third"
+      ],
+      "image": "./images/reicrossroadub.png",
+      "hoverImage": null,
+      "url": null
+    }
+  ]
 }
-
-   "stories": [
-  {
-    "id": "crossroad",
-    "title": "Crossroad",
-    "era": "es!",
-    "storyType": "event",
-    "units": [],
-    "characters": [
-      "rei",
-      "keito"
-    ],
-    "season": "spring",
-    "importance": 5,
-    "summary": "yap",
-    "keyTakeaways": [
-      "first",
-      "second",
-      "third"
-    ],
-    "image": "./images/reicrossroadub.png",
-    "hoverImage": null,
-    "url": null
-  }
-]
-
-
