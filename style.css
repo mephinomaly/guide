@@ -33,15 +33,7 @@ body {
     border-radius: 10px;
    padding: 5px;
 }
-.importance-scale {
-  background-color: #47266E;
-  margin: 30px auto;
-  padding: 20px 12px;
-  max-width: 700px;
-  border-radius: 8px;
-  text-align: center;
-  box-sizing: border-box;
-}
+
 .scale-heading {
     color: #EBFCFB;
   font-size: 14px;
@@ -57,20 +49,7 @@ body {
     align-items: center;
   gap: 5px;
 }
-.importance-name {
- background-color: #47266E;
-    color: #EBFCFB;
- text-align: center;
-   border-radius: 10px;
-    width: 150px;
-   height: 100px;
-   box-sizing: border-box;
-   display: flex;
-   flex-direction: column;
-   justify-content: space-between;
-   margin: 0
-  
-}
+
 .scale-item {
   flex: 1;
       min-width: 0;
