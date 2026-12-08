@@ -26,20 +26,24 @@ body {
         background-color: #47266E;
   margin-left: 150px;
   text-align: left;
-  font-size: 14px;
+  font-size: 10px;
   width: 180px;
   border-radius: 10px;
         padding: 5px;
+  font-weight: bold;
+  letter-spacing: 1px;
 }
 
 .intro-description {
   text-align: center;
-  font-size: 16px;
+  font-size: 10px;
   color: #EBFCFB;
+      font-weight: bold;
+  letter-spacing: 1px;
 }
 
 
-/* IMPORTANCE SCALE */
+/* importance scale */
 
 .importance-scale {
         background-color: #47266E;
@@ -82,13 +86,7 @@ body {
   letter-spacing: 1px;
   margin: 0;
 }
-.scale-footer {
-  color: #BC9EC1;
-  font-size: 10px;
-  font-style: italic;
-  margin-top: 22px;
-  letter-spacing: 1px;
-}
+
 .scale-footer {
         color: #BC9EC1;
       font-size: 10px;
