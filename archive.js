@@ -21,6 +21,11 @@ function createStoryCard(story, charactersById) {
   content.appendChild(
     createElement("h3", "story-title", story.title)
   );
+  if (story.japanesetitle) {
+  content.appendChild(
+    createElement("p", "story-japanese-title", story.japanesetitle)
+  );
+}
   const importance = Number(story.importance) || 0;
 
   content.appendChild(
