@@ -124,16 +124,19 @@ font-size: 16px;
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 20px;
+      padding: 10px
 }
 .story-card {
 background-colors: #47266E;
+      border: 1px solid #dccae8;
       border-radius: 8px;
       padding: 12px;
       display: grid;
-      grid-template-columns: 110px minmax(0,1fr);
-      column-gap: 12px;
-      row-gap: 12px;
-      align-content: start;
+      grid-template-columns: 90px minmax(0,1fr);
+      gap: 10px;
+      
+    min-width: 0;
+      overflow: hidden;
       box-sizing: border-box;
 }
 .story-content {
