@@ -30,6 +30,7 @@
       "title": "Crossroad",
       "era": "es!",
       "storyType": "event",
+       "storyTypeTitle": "Event",
       "characters": [
         "rei",
         "keito"
@@ -51,6 +52,7 @@
       "title": "Resurrection Sunday",
       "era": "es!",
       "storyType": "event",
+      "storyTypeTitle": "Event",
       "characters": [
         "rei",
         "keito",
@@ -73,6 +75,7 @@
       "title": "Learning from the Past",
       "era": "es!!",
       "storyType": "event",
+       "storyTypeTitle": "Event",
       "characters": [
         "rei",
         "keito",
