@@ -28,7 +28,6 @@
     {
       "id": "crossroad",
       "title": "Crossroad",
-      "japaneseTitle": "クロスロード",
       "era": "es!",
       "storyType": "event",
       "characters": [
@@ -50,7 +49,6 @@
     {
       "id": "resurrection-sunday",
       "title": "Resurrection Sunday",
-      "japaneseTitle": "復活祭",
       "era": "es!",
       "storyType": "event",
       "characters": [
@@ -73,7 +71,6 @@
     {
       "id": "succession-match",
       "title": "Learning from the Past",
-      "japaneseTitle": "温故知新",
       "era": "es!!",
       "storyType": "event",
       "characters": [
