@@ -249,8 +249,10 @@ font-size: 10px;
             .h2 {
                   font-size:12px}
             .intro-title {
+                  display: block;
                   margin: 24px auto 0;
-                  width: 180px;
+                  width: 150px;
+      padding: 5px;
                   text-align: center;
                   box-sizing: border-box}
             .intro-description { padding: 0 16px}
