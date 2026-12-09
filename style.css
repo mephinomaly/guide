@@ -256,29 +256,31 @@ font-size: 10px;
                   text-align: center;
                   box-sizing: border-box}
             .intro-description { padding: 0 16px}
-            .importance-scale {
-                  width: calc(100% - 24px);
-                  margin: 24px auto;
-                  padding: 18px 10px;
-                  box-sizing: border-box
+            .importance-scale .scale-items {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 3px;
+    align-items: start;
+  }
+            .importance-scale .scale-item {
+                  min-width: 0,
+                        text-align: center
             }
-            .scale-items {
-                  display: flex;
-                  flex-wrap: wrap;
-                  justify-content: center;
-                  gap: 14px 5px
-            }
-            .scale-item {
-                  flex: 0 0 calc(33.333% - 10px);
-            }
+          
+            
             .scale-stars {
                   font-size: 13px;
                   letter-spacing: 0;
+                   white-space: nowrap;
+    margin-bottom: 8px
             }
             .scale-name {
                   font-size: 9px;
                   letter-spacing: 0;
                   line-height: 1.4;
+                   white-space: normal;
+    overflow-wrap: break-word;
+    text-align: center
             }
             .section-divider {
                   margin: 25px 18px
