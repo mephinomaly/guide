@@ -305,11 +305,19 @@ font-size: 10px;
                   width: 100%;
                   box-sizing: border-box
             }
-            .story-list .story-card {
-                  display: grid;
-    grid-template-columns: 38% minmax(0, 1fr);
-    width: 100%;
-    min-width: 0;
+            .story-list .story-card > .story-image {
+                   width: calc(100% - 12px);
+            height: auto;
+                  min-height: 0px;
+                  max-width: 100%;
+                  align-self: center;
+                  margin: 6px;
+                  border-width: 1px;
+                  object-fit: contain;
+                  object-position: center;
+                  background-color: #47266E
+             
+
   }
             .list-heading {
                   font-size: 14px;
@@ -317,14 +325,7 @@ font-size: 10px;
             }
           
             .story-image {
-                  width: calc(100% - 12px);
-            height: calc(100% - 12px);
-                  min-height: 200px;
-                  margin: 6px;
-                  border-width: 1px;
-                  object-fit: contain;
-                  object-position: center;
-                  background-color: #47266E
+                 
       
                   
             }
