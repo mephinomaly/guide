@@ -21,9 +21,9 @@ function createStoryCard(story, charactersById) {
   content.appendChild(
     createElement("h3", "story-title", story.title)
   );
-  if (story.storyType) {
+  if (story.storyTypeTitle) {
   content.appendChild(
-    createElement("p", "story-storyType", story.storyType)
+    createElement("p", "story-storyTypeTitle", story.storyTypeTitle)
   );
 }
   const importance = Number(story.importance) || 0;
