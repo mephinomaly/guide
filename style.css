@@ -265,3 +265,7 @@ font-size: 10px;
       .story-storyTypeTitle {
             font-size: 10px;
             letter-spacing: 0.5px}
+      .story-stars {
+            font-size: 12px;
+            margin-bottom: 8px
+      }
