@@ -83,7 +83,7 @@ async function loadStories() {
     if (!response.ok) {
       throw new Error("Could not load stories.json: " + response.status);
     }
-    const data = await response.json();n
+    const data = await response.json();
     const charactersById = new Map(
       (data.characters || []).map(character => [
         character.id,
