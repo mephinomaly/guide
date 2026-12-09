@@ -106,9 +106,7 @@ async function loadStories() {
       grid.appendChild(card);
     });
 
-    if (grid.children.length === 0) {
-      grid.textContent = "No stories have been added yet.";
-    }
+  
 
   } catch (error) {
     console.error(error);
