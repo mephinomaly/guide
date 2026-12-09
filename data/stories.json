@@ -44,7 +44,30 @@
         "third"
       ],
       "image": "./images/reicrossroadub.png",
-      "hoverImage": null,
+      "hoverImage": ".images/reicrossroadb.png",
+      "url": null
+    },
+    {
+      "id": "resurrection-sunday",
+      "title": "Resurrection Sunday",
+      "japaneseTitle": "復活祭",
+      "era": "es!",
+      "storyType": "event",
+      "characters": [
+        "rei",
+        "keito",
+        "kaoru"
+      ],
+      "season": "spring",
+      "importance": 5,
+      "summary": "yap",
+      "keyTakeaways": [
+        "first",
+        "second",
+        "third"
+      ],
+      "image": "./images/resurrectionreiub.png",
+      "hoverImage": ".images/resurrectionreib.png",
       "url": null
     }
   ]
