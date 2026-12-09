@@ -283,3 +283,25 @@ font-size: 10px;
                   text-align: center;
                   box-sizing: border-box}
             .intro-description { padding: 0 16px}
+            .importance-scale {
+                  margin: 24px 12px;
+                  padding: 18px 10px
+            }
+            .scale-items {
+                  display: flex;
+                  flex-wrap: wrap;
+                  justify-content: center;
+                  gap: 14px 5px
+            }
+            .scale-item {
+                  flex: 0 0 calc(33.333% - 10px);
+            }
+            .scale-stars {
+                  font-size: 13px;
+                  letter-spacing: 0
+            }
+            .scale-name {
+                  font-size: 9px;
+                  letter-spacing: 0;
+                  line-height: 1.4;
+            }
