@@ -321,7 +321,12 @@ font-size: 10px;
             height: calc(100% - 12px);
                   min-height: 200px;
                   margin: 6px;
-                  border-width: 1px
+                  border-width: 1px;
+                  object-fit: contain;
+                  object-position: center;
+                  background-color: #47266E
+      
+                  
             }
             .story-content {
                   padding: 10px 8px 7px}
