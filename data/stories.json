@@ -69,6 +69,30 @@
       "image": "./images/resurrectionreiub.png",
       "hoverImage": ".images/resurrectionreib.png",
       "url": null
+    },
+    {
+      "id": "succession-match",
+      "title": "Learning from the Past",
+      "japaneseTitle": "温故知新",
+      "era": "es!!",
+      "storyType": "event",
+      "characters": [
+        "rei",
+        "keito",
+        "kaoru",
+        "kuro"
+      ],
+      "season": "spring",
+      "importance": 5,
+      "summary": "yapyap",
+      "keyTakeaways": [
+        "first",
+        "second",
+        "third"
+      ],
+      "image": "./images/successionreiub.png",
+      "hoverImage": ".images/successionreib.png",
+      "url": null
     }
   ]
 }
