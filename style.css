@@ -250,3 +250,12 @@ font-size: 10px;
       .story-card {
             grid-template-columns: 30% minmax(0, 1fr);
       }
+.story-image {
+      min-height: 220px
+}
+      .story-content {
+            padding: 12px 10px 8px
+      }
+      .story-facts {
+            padding: 9px 10px 12px
+      }
