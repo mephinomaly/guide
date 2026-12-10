@@ -44,7 +44,7 @@
         "third"
       ],
       "image": "./images/reicrossroadub.png",
-      "hoverImage": ".images/reicrossroadb.png",
+      "hoverImage": "./images/reicrossroadb.png",
       "url": null
     },
     {
@@ -67,7 +67,7 @@
         "third"
       ],
       "image": "./images/resurrectionreiub.png",
-      "hoverImage": ".images/resurrectionreib.png",
+      "hoverImage": "./images/resurrectionreib.png",
       "url": null
     },
     {
@@ -91,7 +91,7 @@
         "third"
       ],
       "image": "./images/successionreiub.png",
-      "hoverImage": ".images/successionreib.png",
+      "hoverImage": "./images/successionreib.png",
       "url": null
     }
   ]
