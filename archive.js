@@ -10,11 +10,39 @@ function createElement(tag, className, text) {
 }
 function createStoryCard(story, charactersById) {
   const card = createElement("article", "story-card");
-  const image = createElement("img", "story-image");
-  image.src = story.image;
-  image.alt = story.title + " artwork";
-  image.loading = "lazy";
-  card.appendChild(image);
+ 
+  const imageWrapper = createElement("div", "card-pair-wrapper");
+  const imageStick = createElement("div", "card-pair-stick");
+
+  const unbloomed = createElement(
+    "div",
+    "card-single card-unbloomed"
+  );
+
+  const unbloomedImage = createElement("img");
+  unbloomedImage.src = story.image;
+  unbloomedImage.alt = story.title + " unbloomed artwork";
+  unbloomedImage.loading = "lazy";
+  unbloomed.appendChild(unbloomedImage);
+  imageStick.appendChild(unbloomed);
+  if (story.hoverImage) {
+    const bloomed = createElement(
+      "div",
+      "card-single card-bloomed"
+    );
+
+    const bloomedImage = createElement("img");
+    bloomedImage.src = story.hoverImage;
+    bloomedImage.alt = story.title + " bloomed artwork";
+    bloomedImage.loading = "lazy";
+
+    bloomed.appendChild(bloomedImage);
+    imageStick.appendChild(bloomed);
+  }
+
+  imageWrapper.appendChild(imageStick);
+  card.appendChild(imageWrapper);
+
   const content = createElement("div", "story-content");
   content.appendChild(
     createElement("h3", "story-title", story.title)
