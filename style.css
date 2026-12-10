@@ -205,8 +205,8 @@ overflow-wrap: break-word;
       padding: 10px 14px 14px;
       color: #EBFCFB;
 font-size: 10px;
-      line-height: 1.5
-                  min-width: 0;
+      line-height: 1.5;
+                  min-width: 0
 }
 
 .story-facts ul {
