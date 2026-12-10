@@ -363,6 +363,105 @@ font-size: 10px;
             .story-facts ul {
                   padding-left: 14px
             }
+
+.card-pair-wrapper {
+        grid-column: 1;
+  grid-row: 1 / 3;
+  width: calc(100% - 16px);
+  margin: 8px;
+  min-width: 0;
+  align-self: center;
+  overflow: visible;
+  box-sizing: border-box;
+}
+
+.card-pair-stick {
+        position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border: 2px solid #DCCAE8;
+  border-radius: 5px;
+  background-color: #47266E;
+  box-sizing: border-box;
+}
+.card-pair-wrapper .card-single {
+        position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease,
+    opacity 0.2s ease;
+  user-select: none;
+
+}
+
+.card-pair-stick img {
+        display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain
+}
+
+.card-unbloomed {
+        z-index: 2;
+  opacity: 1;
+  transform: scale(1) rotate(-1deg)
+}
+.card-bloomed {
+      z-index: 1;
+  opacity: 0.7;
+  transform: translateX(18px) scale(0.95) rotate(2deg);
+  filter: brightness(70%) drop-shadow(0 0 4px #00000099)
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-pair-wrapper:hover .card-bloomed {
+    z-index: 3;
+    opacity: 1;
+    transform: translateX(0) scale(1) rotate(1deg);
+    filter: brightness(100%) drop-shadow(0 0 4px #00000099)
+  }
+
+  .card-pair-wrapper:hover .card-unbloomed {
+    z-index: 1;
+    opacity: 0;
+    transform: translateX(-18px) scale(0.95) rotate(-2deg);
+    filter: brightness(70%) drop-shadow(0 0 4px #00000099)
+  }
+}
+@media screen and (max-width: 600px) {
+  .card-pair-wrapper {
+    width: calc(100% - 12px);
+    margin: 6px
+  }
+
+  .card-pair-stick {
+   position: relative;
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        background: transparent;
+        border: none;
+        border-radius: 0
+  }
+}
+@media (hover: none), (pointer: coarse) {
+  .card-bloomed {
+    opacity: 0;
+    transform: none
+  }
+
+  .card-unbloomed {
+    opacity: 1;
+    transform: none
+  }
+}
+
+
+            
             @media screen and (max-width: 600px) {
                   .story-list .story-card > .story-image {
                         width: calc(100% - 12px);
