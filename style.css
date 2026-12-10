@@ -235,276 +235,222 @@ font-size: 10px;
 
    
 
-
-      /* phones */
-      @media screen and (max-width: 600px) {
-      h1 {
-                  font-size: 16px
-            }
-            h2 {
-                  font-size:12px}
-            .intro-title {
-                  display: block;
-                  margin: 24px auto 0;
-                  width: 150px;
-                  
-      padding: 5px;
-                  text-align: center;
-                  box-sizing: border-box
-            }
-            .intro-description {
-                  padding: 0 16px;
-                  text-align: center
-            }
-            .importance-scale {
-                  width: calc(100% - 24px);
-    margin: 24px auto;
-    padding: 18px 8px;
-    box-sizing: border-box;
-  }
-            .importance-scale .scale-items {
-                  display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 3px;
-    align-items: start;
-            }
-            .importance-scale .scale-item {
-                  min-width: 0;
-                  flex: none;
-                  text-align: center
-            }
-          
-            
-            .scale-stars {
-                  font-size: 13px;
-                  letter-spacing: 0;
-                   white-space: nowrap;
-    margin-bottom: 8px
-            }
-            .scale-name {
-                  font-size: 9px;
-                  letter-spacing: 0;
-                  line-height: 1.4;
-                   white-space: normal;
-    overflow-wrap: break-word;
-    text-align: center
-            }
-            .section-divider {
-                  margin: 25px 18px
-            }
-            .story-list {
-                  margin: 24px auto;
-                  padding: 10px
-            }
-            .story-list .story-grid {
-                  margin: 24px auto;
-                  padding: 5px;
-                  display: grid;
-                  grid-template-columns: minmax(0, 1fr);
-                  gap: 15px;
-                  width: 100%;
-                  box-sizing: border-box
-            }
-            .story-list .story-card > .story-image {
-                   width: calc(100% - 12px);
-            height: auto;
-                  min-height: 0px;
-                  max-width: 100%;
-                  align-self: center;
-                  margin: 6px;
-                  border-width: 1px;
-                  object-fit: contain;
-                  object-position: center;
-                  background-color: #47266E
-             
-
-  }
-            .list-heading {
-                  font-size: 14px;
-                  letter-spacing: 2px
-            }
-          
-            .story-image {
-                 
-      
-                  
-            }
-            .story-content {
-                  padding: 10px 8px 7px}
-            .story-title {
-                  font-size: 12px;
-                  line-height: 1.3
-            }
-            .story-storyTypeTitle {
-                  font-size: 9px;
-                  letter-spacing: 0
-            }
-            .story-stars {
-                  font-size: 11px;
-                  margin-bottom: 8px
-            }
-            .story-characters img {
-                  width: 22px;
-                  height: 22px
-            }
-            .story-summary {
-                  font-size: 9px;
-                  line-height: 1.45
-            }
-                  .story-facts {
-                         grid-column: 2;
-  border-top: 1px solid #BC9EC1;
-  padding: 10px 14px 14px;
-  color: #EBFCFB;
-  font-size: 10px;
-  line-height: 1.5;
-  min-width: 0
-                  }
-            .story-facts ul {
-                  padding-left: 14px
-            }
-
 .story-card > .card-pair-wrapper {
-      grid-column: 1;
-      grid-row: 1 / 3;
-      width: 100%;
-      min-width: 0;
-      margin: 0;
-      padding: 8px;
-      box-sizing: border-box;
-      align-self: center;
-      overflow: visible
+  grid-column: 1;
+  grid-row: 1 / 3;
+
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 8px;
+  box-sizing: border-box;
+  align-self: center;
 }
-            .card-pair-stick {
-                  position: relative;
-                  width: 100%;
-                  aspect-ratio: 4 / 5
-            }
-            .card-pair-wrapper .card-single {
-                  positon: absolute;
-                  inset: 0;
-                  display: flex;
-                  justify-content: center;
-                  align-items: center;
-                  transition:
-                  transform 0.2s ease,
-                        filter 0.2s ease,
-                        opacity 0.2s ease;
-                  user-select: none
-            }
-            .card-pair-stick img {
-                  display: block;
-                  width: 100%;
-                  height: 100%;
-                  max-width: 100%;
-                  object-fit: contain
-            }
-            .card-unbloomed {
-                  z-index: 2;
-                  opacity: 1;
-                  transform: scale(1) rotate(-1deg);
-            }
-            .card-bloomed {
-                  z-index: 1;
-                  opacity: 0.7;
-                  transform: translateX(18px) scale(0.95) rotate(2deg);
-                  filter: brightness(70%)
-            }
-            @media (hover: hover) and (pointer: fine) {
-                  .card-pair-wrapper:hover .card-bloomed {
-                        z-index: 3;
-                        opacity: 1;
-                        transform: translateX(0) scale(1) rotate(1deg);
-                        filter: brightness(100%)
-                  }
-                  .card-pair-wrapper:hover .card-bloomed {
-                        z-index: 1;
-                        opacity: 0;
-                        transform: translateX(-18px) scale(0.95) rotate(2-deg)
-                  }
-            }
-            @media screen and (max-width: 600px) {
-                  .story-card > .card-pair-wrapper {
-                        padding: 6px
-                  }}
-            @media (hover: none), (pointer: coarse) {
-                  .card-bloomed {
-                        opacity: 0;
-                        transform: none
-                  }
-                  .card-unbloomed {
-                        opacity: 1;
-                        transform: none
-                  }}
-            
+
+.card-pair-stick {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 4 / 5;
+}
+
+.card-pair-wrapper .card-single {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease,
+    opacity 0.2s ease;
+
+  user-select: none;
+}
+
+.card-pair-stick img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
 
 .card-unbloomed {
-        z-index: 2;
+  z-index: 2;
   opacity: 1;
-  transform: scale(1) rotate(-1deg)
+  transform: scale(1) rotate(-1deg);
 }
+
 .card-bloomed {
-      z-index: 1;
+  z-index: 1;
   opacity: 0.7;
   transform: translateX(18px) scale(0.95) rotate(2deg);
-  filter: brightness(70%) drop-shadow(0 0 4px #00000099)
+  filter: brightness(70%);
 }
 
 @media (hover: hover) and (pointer: fine) {
+
   .card-pair-wrapper:hover .card-bloomed {
     z-index: 3;
     opacity: 1;
     transform: translateX(0) scale(1) rotate(1deg);
-    filter: brightness(100%) drop-shadow(0 0 4px #00000099)
+    filter: brightness(100%);
   }
 
   .card-pair-wrapper:hover .card-unbloomed {
     z-index: 1;
     opacity: 0;
     transform: translateX(-18px) scale(0.95) rotate(-2deg);
-    filter: brightness(70%) drop-shadow(0 0 4px #00000099)
+    filter: brightness(70%);
   }
+
 }
+
+
+/* fones */
+
 @media screen and (max-width: 600px) {
-  .card-pair-wrapper {
-    width: calc(100% - 12px);
-    margin: 6px
+
+  h1 {
+    font-size: 16px;
+  }
+
+  h2 {
+    font-size: 12px;
+  }
+
+  .intro-title {
+    display: block;
+    margin: 24px auto 0;
+    width: 150px;
+    padding: 5px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .intro-description {
+    padding: 0 16px;
+    text-align: center;
+  }
+  .importance-scale {
+    width: calc(100% - 24px);
+    margin: 24px auto;
+    padding: 18px 8px;
+    box-sizing: border-box;
+  }
+  .importance-scale .scale-items {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 3px;
+    align-items: start;
+  }
+  .importance-scale .scale-item {
+    min-width: 0;
+    flex: none;
+    text-align: center;
+  }
+  .scale-stars {
+    font-size: 11px;
+    letter-spacing: 0;
+    white-space: nowrap;
+    margin-bottom: 8px;
+  }
+
+  .scale-name {
+    font-size: 8px;
+    letter-spacing: 0;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+
+  .section-divider {
+    margin: 25px 18px;
+  }
+
+  .story-list {
+    margin: 24px auto;
+    padding: 10px;
+  }
+
+  .story-list .story-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+    width: 100%;
+    margin: 0;
+    padding: 5px;
+    box-sizing: border-box;
+  }
+
+  .story-list .story-card {
+    display: grid;
+    grid-template-columns: 38% minmax(0, 1fr);
+    width: 100%;
+    min-width: 0;
+  }
+
+  .story-card > .card-pair-wrapper {
+    padding: 6px;
   }
 
   .card-pair-stick {
-   position: relative;
-        width: 100%;
-        aspect-ratio: 4 / 5;
-        background: transparent;
-        border: none;
-        border-radius: 0
+    aspect-ratio: 4 / 5;
   }
+
+  .story-content {
+        
+          padding: 10px 8px 7px;
+  }
+
+  .story-title {
+    font-size: 12px;
+    line-height: 1.3;
+  }
+
+  .story-japanese-title {
+    font-size: 9px;
+    letter-spacing: 0;
+  }
+
+  .story-stars {
+    font-size: 11px;
+    margin-bottom: 8px;
+  }
+
+  .story-characters img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .story-summary {
+    font-size: 9px;
+    line-height: 1.45;
+  }
+
+  .story-facts {
+    padding: 8px;
+    font-size: 9px;
+  }
+
+  .story-facts ul {
+    padding-left: 14px;
+  }
+
 }
 @media (hover: none), (pointer: coarse) {
+
   .card-bloomed {
     opacity: 0;
-    transform: none
+    transform: none;
   }
 
   .card-unbloomed {
     opacity: 1;
-    transform: none
+    transform: none;
   }
+
 }
-
-
-            
-            @media screen and (max-width: 600px) {
-                  .story-list .story-card > .story-image {
-                        width: calc(100% - 12px);
-                        height: auto;
-                        min-height: 0;
-                        max-width: 100%;
-                        margin: 6px;
-                        align-self: center;
-                        object-fit: contain;
-                        object-position: center;
-                        border-width: 1px;
-                        background-color: #47266e
-                  }
-      }
