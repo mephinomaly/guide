@@ -43,7 +43,7 @@ function createStoryCard(story, charactersById) {
   imageWrapper.appendChild(imageStick);
   card.appendChild(imageWrapper);
 
-  if (story.hoverImage && window.matchMedia"(hover: none), (pointer: coarse)"
+  if (story.hoverImage && window.matchMedia("(hover: none), (pointer: coarse)"
                                             ).matches){
     imageWrapper.setAttribute("role", "button");
     imageWrapper.setAttribute("tabindex", "0");
