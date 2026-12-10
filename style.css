@@ -429,14 +429,18 @@ font-size: 10px;
 }
 @media (hover: none), (pointer: coarse) {
 
-  .card-bloomed {
-    opacity: 0;
-    transform: none;
-  }
-
-  .card-unbloomed {
-    opacity: 1;
-    transform: none;
-  }
+.card-pair-wrapper {
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent
+}
+      .card-bloomed {
+            opacity: 0;
+            transform: none
+      }
+      .card-unbloomed {
+            z-index: 2;
+            opacity: 1;
+            transform: none;
+      }
 
 }
