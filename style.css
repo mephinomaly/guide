@@ -428,19 +428,29 @@ font-size: 10px;
 
 }
 @media (hover: none), (pointer: coarse) {
-
-.card-pair-wrapper {
-      cursor: pointer;
-      -webkit-tap-highlight-color: transparent
-}
-      .card-bloomed {
-            opacity: 0;
-            transform: none
-      }
-      .card-unbloomed {
-            z-index: 2;
-            opacity: 1;
-            transform: none;
-      }
+  .card-pair-wrapper {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .card-bloomed {
+    opacity: 0;
+    transform: none;
+  }
+  .card-unbloomed {
+    z-index: 2;
+    opacity: 1;
+    transform: none;
+  }
+  .card-pair-wrapper.is-bloomed .card-bloomed {
+    z-index: 3;
+    opacity: 1;
+    transform: translateX(0) scale(1) rotate(1deg);
+    filter: brightness(100%);
+  }
+  .card-pair-wrapper.is-bloomed .card-unbloomed {
+    z-index: 1;
+    opacity: 0;
+    transform: translateX(-18px) scale(0.95) rotate(-2deg);
+  }
 
 }
