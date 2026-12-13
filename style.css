@@ -731,12 +731,13 @@ header {
   }
 
   header {
-    padding-top: 38px;
+    padding-top: 45px;
   }
 
   .theme-toggle {
-    top: 7px;
+    top: 8px;
     right: 10px;
+        transform: none;
     padding: 6px 9px;
     font-size: 8px
   }
