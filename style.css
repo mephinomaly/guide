@@ -234,7 +234,9 @@ font-size: 10px;
  margin-bottom: 4px;
 }
 
-   
+   .story-card.character-filter-hidden {
+  display: none;
+}
 
 .story-card > .card-pair-wrapper {
   grid-column: 1;
