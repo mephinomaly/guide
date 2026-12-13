@@ -655,3 +655,12 @@ margin-bottom: 7px;
     gap: 9px
   }
 }
+@media screen and (max-width: 600px) {
+  .guide-search {
+    width: 88%;
+    max-width: 420px;
+    margin: 0 auto 16px
+  }
+  .guide-search input {
+    width: 100%
+  }
