@@ -458,7 +458,7 @@ font-size: 10px;
       width: 100%;
       margin: 25px 0 30px
 }
-/*search note finished"/
+/* search not finished */
 .guide-search {
       color: #47266e;
       font-size: 11px;
@@ -490,25 +490,25 @@ margin-bottom: 7px;
       outline: 2px solid #bc96ec1
 }
 
-guide-filter-panel {
+.guide-filter-panel {
       background: #47266e;
       border: 1px solid #DCCAE8;
       border-radius: 8px;
   padding: 16px
 }
-guide-filter-heading {
+.guide-filter-heading {
       display: flex;
       align-items: center;
       justify-content: space-between;
       margin-bottom: 15px
 }
-guide-filter-heading h4 {
+.guide-filter-heading h4 {
       color: #ebfcfb;
       font-size: 12px;
       letter-spacing: 2px;
       margin: 0
 }
-guide-filter-heading button {
+.guide-filter-heading button {
       border: none;
       background: transparent;
       color: #dccae8;
@@ -520,7 +520,7 @@ guide-filter-heading button {
 
 .guide-filter-section {
       min-width: 0;
-      margins: 0;
+      margin: 0;
       padding: 10px;
       border: 1px solid #8b6ca3;
       border-radius: 6px
@@ -540,7 +540,7 @@ guide-filter-heading button {
 }
 .filter-chip {
       position: relative;
-      display: infinite-flex;
+      display: inline-flex;
       cursor: pointer
 }
 
@@ -612,7 +612,7 @@ guide-filter-heading button {
       background: #dccae8;
       border: 2px solid #e8fcfb;
 }
-.character-chip input:focus-visible + character-chip-content {
+.character-chip input:focus-visible + .character-chip-content {
       outline: 2px solid #ebfcf8;
       outline-offset: 2px
 }
@@ -620,5 +620,12 @@ guide-filter-heading button {
       text-align: center;
       min-width: 24px
 }
-
-
+.guide-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px
+}
+  .guide-filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px
+  }
