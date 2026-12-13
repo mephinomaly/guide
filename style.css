@@ -488,3 +488,33 @@ guide-filter-heading {
       justify-content: space-between;
       margin-bottom: 15px
 }
+guide-filter-heading h4 {
+      color: #ebfcfb;
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin: 0
+}
+guide-filter-heading button {
+      border: none;
+      background: transparent;
+      color: #dccae8;
+      font-family: inherit;
+      font-size: 9px;
+      letter-spacing: 1px;
+      cursor: pointer
+}
+
+.guide-filter-section {
+      min-width: 0;
+      margins: 0;
+      padding: 10px;
+      border: 1px solid #8b6ca3;
+      border-radius: 6px
+}
+guide-filter-section legend {
+      color: #dccae8;
+       font-size: 10px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      padding: 0 5px
+}
