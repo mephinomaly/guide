@@ -201,12 +201,21 @@ overflow-wrap: break-word;
 }
             .story-facts {
       grid-column: 2;
-      border-top: 1px solid #BC9EC1;
-      padding: 10px 14px 14px;
+                  position: relative;
+      border-top: none;
+      padding: 12px 14px 14px;
       color: #EBFCFB;
 font-size: 10px;
       line-height: 1.5;
                   min-width: 0
+}
+.story-facts: :before {
+      content: "";
+      display: block;
+      width: 65%;
+      height: 1px;
+      background-color: #bc9ec1;
+      margin: 0 auto 12px
 }
 
 .story-facts ul {
