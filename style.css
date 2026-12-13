@@ -731,15 +731,31 @@ header {
   }
 
   header {
-    padding-top: 45px;
+    padding: 20px 14px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px
   }
+      header h1, header h2 {
+            text-align: left
+      }
+      header h1 {
+            font-size: 20px
+      }
+      header h2 {
+            font-size: 12px
+      }
+      
 
   .theme-toggle {
-    top: 8px;
-    right: 10px;
+        position: static;
+
+        
         transform: none;
-    padding: 6px 9px;
-    font-size: 8px
+    padding: 6px 8px;
+    font-size: 8px;
+        flex-shrink: 0
   }
 
 }
