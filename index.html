@@ -64,7 +64,7 @@
       
 <div class="guide-controls">
  <div class="guide-search">
-  <label for="story-search">search stories"</label>
+  <label for="story-search">search stories</label>
    <input
     type="search"
     id="story-search"
@@ -85,6 +85,17 @@
        </div>
       </details>
 
+      <details class="filter-group">
+       <summary>Story Type</summary>
+<div class="filter-options">
+ <label><input type="checkbox" value="event"> Event</label>
+          <label><input type="checkbox" value="scout"> Scout</label>
+          <label><input type="checkbox" value="main"> Main Story</label>
+          <label><input type="checkbox" value="idol"> Idol Story</label>
+ <label><input type="checkbox" value="sub"> Sub Story</label>
+          <label><input type="checkbox" value="other"> Other</label>
+</div>
+      </details>
      <style>
       .guide-controls {
        width: 100%;
@@ -126,6 +137,24 @@
   cursor: pointer
 }
 
+      .filter-group {
+       position: relative;
+       min-width: 0
+      }
+      .filter-group summary {
+       font-size: 11px;
+  font-weight: bold;
+       color: #47266E;
+       background-color: #EBFCFB;
+       align-items: center;
+       padding: 11px 10px;
+        gap: 5px
+       display: flex;
+       justify-content: space-between;
+border-radius: 5px;
+        cursor: pointer;
+  list-style: none
+      }
      </style>
 
 
