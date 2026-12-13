@@ -475,6 +475,20 @@ font-weight: bold;
 margin-bottom: 7px;
       display: block
 }
+.guide-search input {
+      color: #47266e;
+      background: #ffffff;
+      font-family: inherit;
+      font-size: 12px;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 12px 14px;
+      border: 1px solid #bc9ec1;
+      border-radius: 6px;
+}
+.guide-search input:focus {
+      outline: 2px solid #bc96ec1
+}
 
 guide-filter-panel {
       background: #47266e;
