@@ -665,6 +665,7 @@ margin-bottom: 7px;
   .guide-search input {
     width: 100%
   }
+}
       @media screen and (max-width: 600px) {
             .guide-search,
             .guide-filter-panel {
