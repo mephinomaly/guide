@@ -586,5 +586,25 @@ guide-filter-heading button {
       transition: 0.2s ease
 }
 
+.character-chip-content img {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 1px solid #dccae8
+}
+.character-chip input:checked + .character-chip-content {
+      background: #dccae8;
+      border: 2px solid #e8fcfb;
+}
+.character-chip input:focus-visible + character-chip-content {
+      outline: 2px solid #ebfcf8;
+      outline-offset: 2px
+}
+.importance-chips .filter-chip > span {
+      text-align: center;
+      min-width: 24px
+}
 
 
