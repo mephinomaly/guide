@@ -62,14 +62,41 @@
 </div>
       <hr class="section-divider">
       
-<div class="unit-filter">
-<summary>Units</summary>
+<div class="guide-controls">
+ <div class="guide-search">
+  <label for="story-search">search stories"</label>
+   <input
+    type="search"
+    id="story-search"
+    placeholder="search">
+ </div>
 </div>
+
+     <div class="filter-panel-heading">
+      <h4>filter for stories</h4>
+     </div>
+     <div class="filter-grid">
+
+      <details class="filter-group">
+       <summary>Era</summary>
+       <div class="filter-options">
+        <label><input type="checkbox" value="es!"> ! Era</label>
+  <label><input type="checkbox" value="es!!"> !! Era</label>
+       </div>
+      </details>
+
      <style>
-.unit-filter {
- color: #47266E;
- font-size: 14px;
- justify-content: center
+      .guide-controls {
+       width: 100%;
+       margin: 25px 0 30px
+      }
+      .guide-search {
+       margin-bottom: 18px
+      }
+    .filter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px
 }
      </style>
 
