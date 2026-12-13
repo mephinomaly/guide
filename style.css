@@ -589,14 +589,14 @@ margin-bottom: 7px;
       cursor: pointer;
 }
 .character-chip-content {
-       background: #f4f4ed;
+       background: transparent;
       color: #47266e;
       font-size: 9px;
       font-weight: bold;
       display: flex;
       align-items: center;
       gap: 6px;
-      height: 100%;
+  
       box-sizing: border-box;
       padding: 5px;
       border: 1px solid #bc9ec1;
@@ -611,15 +611,21 @@ margin-bottom: 7px;
       flex-shrink: 0;
       object-fit: cover;
       border-radius: 50%;
-      border: 1px solid #dccae8
+      border: none
 }
+.character-chip input:checked + .character-chip-content img {
+  outline: 2px solid #DCCAE8;
+  outline-offset: 3px
+}
+
 .character-chip input:checked + .character-chip-content {
-      background: #dccae8;
-      border: 2px solid #e8fcfb;
+  color: #DCCAE8;
 }
-.character-chip input:focus-visible + .character-chip-content {
-      outline: 2px solid #ebfcf8;
-      outline-offset: 2px
+
+.character-chip input:focus-visible + .character-chip-content img {
+  outline: 2px solid #EBFCFB;
+  outline-offset: 3px
+
 }
 .importance-chips .filter-chip > span {
       text-align: center;
