@@ -217,7 +217,7 @@ async function loadStories() {
   }
 }
 const filterForm = document.getElementById("guide-filter-form");
-if  (filterform) {
+if  (filterForm) {
   filterForm.addEventListener("reset", () => {
     requestAnimationFrame(applyCharacterFilter);
   });
