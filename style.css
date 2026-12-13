@@ -548,16 +548,16 @@ guide-filter-heading button {
       border-radius: 4px
 }
 
-
-
-
-
-
-
-.filter-chip input,
-.character-chip input {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      opacity: 0
+.filter-chip input:checked + span {
+      background: #dccae8;
+      border-color: #ebfcfb;
+      box-shadow: inset 0 0 0 1px #47266e
 }
+.filter-chip input:focus-visible + span {
+      outline: 2px solid #ebfcf8;
+      outline-offset: 2px
+}
+
+
+
+
