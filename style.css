@@ -209,7 +209,7 @@ font-size: 10px;
       line-height: 1.5;
                   min-width: 0
 }
-.story-facts: :before {
+.story-facts::before {
       content: "";
       display: block;
       width: 65%;
