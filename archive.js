@@ -8,8 +8,60 @@ function createElement(tag, className, text) {
   }
   return element;
 }
+
+function populateCharacterFilters(characters) {
+  const characterGrid = document.getElementById("character-filter-grid");
+  if (!characterGrid) return;
+  characterGrid.replaceChildren();
+  characters.forEach(character => {
+    const label = createElement("label", "character-chip");
+    const checkbox = documnet.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.name = "character";
+    checkbox.value = character.id;
+    const content = createElement("span", "character-chip-content");
+
+    if (character.image) {
+      const image = document.createElement("img");
+      image.src = character.image;
+      image.alt = "";
+      image.loading = "lazy";
+      content.appendChild(image);
+    }
+content.appendChild(
+  createElement("span", "", character.name)
+  );
+    label.appendChild(checkbox);
+    label.appendChild(content);
+    characterGrid.appendChild(label);
+  });
+  characterGrid.addEventListener("change", applyCharacterFilter);
+}
+function applyCharacterFilter() {
+  const selectedCharacters = [
+    ...document.querySelectorAll (
+      '#character-filter-grid input[name="character"]:checked'
+      )
+    ].map(input => input.value);
+  document.querySelectorAll(".story-card").forEach(card => {
+    const storyCharacters = (card.dataset.characters || "")
+    .split(" ")
+    .filter(Booelean);
+
+    const matchesCharacters = selectedCharacters.every(id => storyCharacters.includes(id)
+      );
+    card.classList.toggle{
+      "character-filter-hidden",
+        !matchesCharacters
+      );
+    });
+}
+  
+
+
 function createStoryCard(story, charactersById) {
   const card = createElement("article", "story-card");
+  card.dataset.characters = (story.characters || []).join(" ");
  
   const imageWrapper = createElement("div", "card-pair-wrapper");
   const imageStick = createElement("div", "card-pair-stick");
@@ -145,6 +197,7 @@ async function loadStories() {
       throw new Error("Could not load stories.json: " + response.status);
     }
     const data = await response.json();
+    populateCharacterFilters(data.characters || []);
     const charactersById = new Map(
       (data.characters || []).map(character => [
         character.id,
