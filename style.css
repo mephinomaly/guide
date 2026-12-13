@@ -456,7 +456,9 @@ font-size: 10px;
 }
 .guide-controls {
       width: 100%;
-      margin: 25px 0 30px
+      margin: 25px auto 30px;
+      box-sizing: border-box;
+      max-width: 850px
 }
 /* search not finished */
 .guide-search {
@@ -487,7 +489,7 @@ margin-bottom: 7px;
       border-radius: 6px;
 }
 .guide-search input:focus {
-      outline: 2px solid #bc96ec1
+      outline: 2px solid #BC9EC1
 }
 
 .guide-filter-panel {
