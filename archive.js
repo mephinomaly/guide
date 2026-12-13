@@ -15,7 +15,7 @@ function populateCharacterFilters(characters) {
   characterGrid.replaceChildren();
   characters.forEach(character => {
     const label = createElement("label", "character-chip");
-    const checkbox = documnet.createElement("input");
+  const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
     checkbox.name = "character";
     checkbox.value = character.id;
@@ -46,14 +46,14 @@ function applyCharacterFilter() {
   document.querySelectorAll(".story-card").forEach(card => {
     const storyCharacters = (card.dataset.characters || "")
     .split(" ")
-    .filter(Booelean);
+  .filter(Boolean);
 
     const matchesCharacters = selectedCharacters.every(id => storyCharacters.includes(id)
       );
-    card.classList.toggle{
-      "character-filter-hidden",
-        !matchesCharacters
-      );
+   card.classList.toggle(
+  "character-filter-hidden",
+  !matchesCharacters
+);
     });
 }
   
@@ -216,5 +216,10 @@ async function loadStories() {
       "Couldn't load the stories. Please check stories.json.";
   }
 }
-
+const filterForm = document.getElementById("guide-filter-form");
+if  (filterform) {
+  filterForm.addEventListener("reset", () => {
+    requestAnimationFrame(applyCharacterFilter);
+  });
+}
 loadStories();
