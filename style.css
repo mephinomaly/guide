@@ -590,17 +590,17 @@ margin-bottom: 7px;
 }
 .character-chip-content {
        background: transparent;
-      color: #47266e;
+      color: #EBFCFB;
       font-size: 9px;
       font-weight: bold;
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 9px;
   
       box-sizing: border-box;
       padding: 5px;
-      border: 1px solid #bc9ec1;
-      border-radius: 5px;
+      border: none;
+      border-radius: 0px;
      
       transition: 0.2s ease
 }
@@ -636,7 +636,10 @@ margin-bottom: 7px;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px
 }
+
+@media screen and (max-width: 600px) {
   .guide-filter-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 9px
   }
+}
