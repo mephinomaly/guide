@@ -28,9 +28,7 @@ function populateCharacterFilters(characters) {
       image.loading = "lazy";
       content.appendChild(image);
     }
-content.appendChild(
-  createElement("span", "", character.name)
-  );
+
     label.appendChild(checkbox);
     label.appendChild(content);
     characterGrid.appendChild(label);
