@@ -19,6 +19,7 @@ header {
            background-color: #47266E;
   margin: 0;
   padding: 1px;
+      position: relative
 }
 
 body {
@@ -774,13 +775,13 @@ margin-bottom: 7px;
   .theme-toggle {
         position: static;
 
-        margin: 0;
+      
         transform: none;
-    padding: 5px;
+    padding: 0px;
     font-size: 18px;
         flex-shrink: 0;
-        width: 30px;
-        height: 30px;
+        width: 32px;
+        height: 32px;
         display: flex;
         align-items: center;
         justify-content: center;
