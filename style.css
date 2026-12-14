@@ -85,13 +85,16 @@ body {
 .scale-item {
   flex: 1;
   min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center
 }
 .scale-stars {
   color: #EBFCFB;
   font-size: 16px;
   letter-spacing: 2px;
   margin: 0 0 8px;
-      min-height: 22px;
+      height: 22px;
       display: flex;
       justify-content: center;
       align-items: center
@@ -101,14 +104,14 @@ body {
   font-size: 10px;
   font-weight: bold;
   letter-spacing: 1px;
-  margin: 0;
+  margin: 0
 }
 
 .scale-footer {
         color: #BC9EC1;
       font-size: 10px;
       margin-top: 22px;
-      letter-spacing: 1px;
+      letter-spacing: 1px
 }
 .section-divider {
 border: none;
