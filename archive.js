@@ -130,6 +130,13 @@ function createStoryCard(story, charactersById) {
   content.appendChild(
     createElement("h3", "story-title", story.title)
   );
+  content.appendChild(
+  createElement(
+    "p",
+    "story-storyTypeTitle",
+    story.storyTypeTitle || story.storyType || ""
+  )
+);
   const importance = Number(story.importance) || 0;
   content.appendChild(
     createElement(
