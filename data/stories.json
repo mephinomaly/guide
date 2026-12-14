@@ -13,14 +13,21 @@
       "name": "Kaoru Hakaze",
       "unit": "undead",
       "agency": "rhythm-link",
-      "image": "./images/characters/undead/kaoru.png"
+      "image": "./images/kaoru.png"
     },
     {
       "id": "koga",
       "name": "Koga Oogami",
       "unit": "undead",
       "agency": "rhythm-link",
-      "image": "./images/characters/undead/koga.png"
+      "image": "./images/koga.png"
+    },
+     {
+      "id": "adonis",
+      "name": "Adonis Otogari",
+      "unit": "undead",
+      "agency": "rhythm-link",
+      "image": "./images/adonis.png"
     }
   ],
 
