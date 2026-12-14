@@ -622,7 +622,7 @@ margin-bottom: 7px;
       flex-wrap: wrap;
       align-items: center;
       justify-content: flex-start;
-      gap: 5px 8px
+      gap: 4px 6px
 }
 .character-chip {
       position: relative;
