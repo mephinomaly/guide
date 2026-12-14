@@ -478,6 +478,13 @@ font-size: 10px;
       max-width: 850px
 }
 /* search not finished */
+.guide-control-panel {
+      background-color: #47266e;
+      border: 1px solid #dccae8;
+      border-radius: 8px;
+      padding: 16px;
+      box-sizing: border-box
+}
 .guide-search {
       color: #47266e;
       font-size: 11px;
@@ -510,10 +517,11 @@ margin-bottom: 7px;
 }
 
 .guide-filter-panel {
-      background: #47266e;
-      border: 1px solid #DCCAE8;
-      border-radius: 8px;
-  padding: 16px
+      background: transparent;
+      border: none;
+      border-radius: 0px;
+  padding: 0px;
+      margin: 0
 }
 .guide-filter-heading {
       display: flex;
