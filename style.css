@@ -687,27 +687,24 @@ margin-bottom: 7px;
 
 .theme-toggle {
   position: absolute;
-  top: 50%;
+  top: 10px;
   right: 16px;
-      transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
 
   display: flex;
   align-items: center;
-  gap: 6px;
-
-  padding: 7px 12px;
+  justify-content: center;
+  padding: 0;
   background: transparent;
   border: 1px solid #DCCAE8;
-  border-radius: 20px;
-
+  border-radius: 50%;
   color: #EBFCFB;
   font-family: inherit;
-  font-size: 9px;
-  font-weight: bold;
-  letter-spacing: 1px;
+  font-size: 20px;
 
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  z-index: 10
 }
 
 .theme-toggle:hover {
