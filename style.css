@@ -4,7 +4,7 @@ h1 {
   text-align: center;
   padding: 5px;
   font-weight: bold;
-  letter-spacing: 1px;
+  letter-spacing: 1px
 }
 h2 {
    color: #EBFCFB;
@@ -12,7 +12,7 @@ h2 {
   text-align: center;
   padding: 2px;
   font-weight: bold;
-  letter-spacing: 1px;
+  letter-spacing: 1px
 }
 
 header {
@@ -36,7 +36,7 @@ body {
   border-radius: 10px;
         padding: 5px;
   font-weight: bold;
-  letter-spacing: 1px;
+  letter-spacing: 1px
 }
 
 .intro-description {
@@ -54,9 +54,6 @@ body {
       padding-top: 12px
       
 }
-
-
-/* importance scale */
 
 .importance-scale {
         background-color: #47266E;
@@ -323,8 +320,6 @@ font-size: 10px;
 }
 
 
-/* fones */
-
 @media screen and (max-width: 600px) {
 .guide-control-panel {
   width: calc(100% - 24px);
@@ -438,22 +433,22 @@ font-size: 10px;
 
   .story-stars {
     font-size: 11px;
-    margin-bottom: 8px;
+    margin-bottom: 8px
   }
 
   .story-characters img {
     width: 22px;
-    height: 22px;
+    height: 22px
   }
 
   .story-summary {
     font-size: 9px;
-    line-height: 1.45;
+    line-height: 1.45
   }
 
   .story-facts {
     padding: 8px;
-    font-size: 9px;
+    font-size: 9px
   }
 
   .story-facts ul {
@@ -464,27 +459,27 @@ font-size: 10px;
 @media (hover: none), (pointer: coarse) {
   .card-pair-wrapper {
     cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
+    -webkit-tap-highlight-color: transparent
   }
   .card-bloomed {
     opacity: 0;
-    transform: none;
+    transform: none
   }
   .card-unbloomed {
     z-index: 2;
     opacity: 1;
-    transform: none;
+    transform: none
   }
   .card-pair-wrapper.is-bloomed .card-bloomed {
     z-index: 3;
     opacity: 1;
     transform: translateX(0) scale(1) rotate(1deg);
-    filter: brightness(100%);
+    filter: brightness(100%)
   }
   .card-pair-wrapper.is-bloomed .card-unbloomed {
     z-index: 1;
     opacity: 0;
-    transform: translateX(-18px) scale(0.95) rotate(-2deg);
+    transform: translateX(-18px) scale(0.95) rotate(-2deg)
   }
 
 }
@@ -500,7 +495,7 @@ font-size: 10px;
       border: 1px solid #dccae8;
       border-radius: 8px;
       padding: 16px;
-      box-sizing: border-box;
+      box-sizing: border-box
 }
 .guide-search {
       color: #ffffff;
@@ -527,7 +522,7 @@ margin-bottom: 7px;
       box-sizing: border-box;
       padding: 12px 14px;
       border: 1px solid #bc9ec1;
-      border-radius: 6px;
+      border-radius: 6px
 }
 .guide-search input:focus {
       outline: 2px solid #BC9EC1
@@ -723,7 +718,7 @@ margin-bottom: 7px;
 
 .theme-toggle:focus-visible {
   outline: 2px solid #EBFCFB;
-  outline-offset: 3px;
+  outline-offset: 3px
 }
 
 @media screen and (max-width: 600px) {
