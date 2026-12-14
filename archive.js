@@ -222,20 +222,24 @@ if  (filterForm) {
 }
 loadStories();
 const themeToggle = document.querySelector(".theme-toggle");
-const themeIcon = themeToggle.querySelector(".theme-icon");
-function updateThemeIcon () {
-  const isDark = document.documentElement.dataset.theme === "dark";
-  themeIcon.textContent = isDark ? "☀" : "☾";
-  themeToggle.setAttribute)
-  "aria-label",
-    isDark ? "Switch to light mode" : "Switch to dark mode"
-  );
-}
-updateThemeIcon();
-themeToggle.addEventListener("click", () => {
-  const isDark = documentElement.dataset.theme === "dark";
-  const newTheme = isDark ? "light" : "dark";
-  document.documentElement.dataset.theme = newTheme;
-  localStorage.setItem("guide-theme", newTheme);
+if (themeToggle) {
+  const themeIcon = themeToggle.querySelector(".theme-icon");
+  function updateThemeIcon() {
+    const isDark = document.documentElement.dataset.theme === "dark";
+    if (themeIcon) {
+      themeIcon.textContent = isDark ? "☀" : "☾";
+    }
+    themeToggle.setAttribute(
+      "aria-label",
+      isDark ? "Switch to light mode" : "Switch to dark mode"
+    );
+  }
   updateThemeIcon();
-});
+  themeToggle.addEventListener("click", () => {
+    const isDark = document.documentElement.dataset.theme === "dark";
+    const newTheme = isDark ? "light" : "dark";
+    document.documentElement.dataset.theme = newTheme;
+    localStorage.setItem("guide-theme", newTheme);
+    updateThemeIcon();
+  });
+}
