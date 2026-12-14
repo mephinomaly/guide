@@ -78,7 +78,7 @@ body {
 .scale-items {
   display: flex;
   justify-content: space-around;
-  align-items: center;
+  align-items: flex-start;
   gap: 5px;
 }
 
