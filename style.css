@@ -317,7 +317,12 @@ font-size: 10px;
 /* fones */
 
 @media screen and (max-width: 600px) {
-
+.guide-control-panel {
+  width: calc(100% - 24px);
+  max-width: 420px;
+  margin: 25px auto 30px;
+  box-sizing: border-box
+}
   h1 {
     font-size: 16px;
   }
@@ -341,8 +346,7 @@ font-size: 10px;
   }
   .importance-scale {
     width: calc(100% - 24px);
-    margin: 25px auto 30px;
-    max-width: 240px;
+    margin: 25px auto;
     box-sizing: border-box
   }
   .importance-scale .scale-items {
