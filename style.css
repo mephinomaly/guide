@@ -28,20 +28,22 @@ header {
 }
 
 
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background-image: url("images/bg2.jpg";
+  background-image: url("images/bg2.jpg");
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-size: cover;
+  background-position: center;
 
   margin: 0;
-      font-family: "Arial", serif
+  font-family: "Arial", serif;
 }
-      html {
-      scroll-behavior: smooth
-}
-   
-}
+
 .guide-nav {
       align-items: center;
       width: 90%;
