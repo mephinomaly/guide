@@ -717,7 +717,7 @@ margin-bottom: 7px;
       flex-wrap: wrap;
       align-items: center;
       justify-content: flex-start;
-      gap: 4px 6px
+      gap: 2px 4px
 }
 .character-chip {
       position: relative;
@@ -736,7 +736,7 @@ margin-bottom: 7px;
       gap: 6px;
   
 
-      padding: 4px;
+      padding: 2px;
       border: none;
       border-radius: 0px;
      
@@ -745,8 +745,8 @@ margin-bottom: 7px;
 }
 
 .character-chip-content img {
-      width: 28px;
-      height: 28px;
+      width: 36px;
+      height: 36px;
       flex-shrink: 0;
       object-fit: cover;
       border-radius: 0%;
