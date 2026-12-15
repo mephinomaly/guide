@@ -46,6 +46,13 @@ body {
       outline: 1px solid #EBFCFB;
       outline-offset: 4px
 }
+.nav-link {
+      align-items: center;
+      gap: 8px;
+      padding: 10px;
+      color: #EBFCFB;
+      font-size: 16px
+}
 
 .intro-title {
         background-color: #47266E;
