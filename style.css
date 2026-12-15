@@ -1,40 +1,4 @@
-.landing-section  {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      position: relative;
-      padding: 40px 20px 70px;
-      box-sizing: border-box
-}
-.landing-content {
-      width: 100%}
-.scroll-down {
-      position: absolute;
-      bottom: 25px;
-      left: 50%;
-      transform: translateX(-50%);
-      color: #dccae8;
-      font-size: 32px;
-      text-decoration: none;
-      animation: arrow-bounce 1.5s infinite;
-      cursor: pointer
-}
-.scroll-down:hover {
-      color: #bc9ec1}
-@keyframes arrow-bounce {
-  0%, 20%, 50%, 80%, 100% {
-    transform: translate(-50%, 0);
-  }
 
-  40% {
-    transform: translate(-50%, -8px);
-  }
-
-  60% {
-    transform: translate(-50%, -4px);
-  }
-}
 
 
 h1 {
