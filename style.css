@@ -740,7 +740,8 @@ margin-bottom: 7px;
       border: none;
       border-radius: 0px;
      
-      transition: 0.2s ease
+      transition: 0.2s ease;
+      position: relative
 }
 
 .character-chip-content img {
@@ -749,15 +750,12 @@ margin-bottom: 7px;
       flex-shrink: 0;
       object-fit: cover;
       border-radius: 0%;
-      border: none
+      border: none;
+      transition: 0.2s ease
 }
 .character-chip input:checked + .character-chip-content img {
-  outline: none;
- filter:
-    drop-shadow(0 0 1px white)
-    drop-shadow(0 0 1px white)
-    drop-shadow(0 0 1px white);
-  transform: scale(1.08)
+   outline: 1px solid white;
+  outline-offset: 4px
 }
 .character-chip-content img {
       transition: filter 0.2s ease, transform 0.2s ease}
