@@ -33,26 +33,73 @@ function populateCharacterFilters(characters) {
     label.appendChild(content);
     characterGrid.appendChild(label);
   });
-  characterGrid.addEventListener("change", applyCharacterFilter);
-}
-function applyCharacterFilter() {
-  const selectedCharacters = [
-    ...document.querySelectorAll (
-      '#character-filter-grid input[name="character"]:checked'
-      )
-    ].map(input => input.value);
-  document.querySelectorAll(".story-card").forEach(card => {
-    const storyCharacters = (card.dataset.characters || "")
-    .split(" ")
-  .filter(Boolean);
 
-    const matchesCharacters = selectedCharacters.every(id => storyCharacters.includes(id)
+}
+function applyFilters() {
+  const getSelected = name => [
+    ...document.querySelectorAll (
+     'input[name="${name}"]:checked'
+      )
+  
+    
+    ].map(input => input.value.toLowerCase());
+
+  const selectedEras = getSelected("era");
+  const selectedEras = getSelected("storyType");
+    const selectedUnits = getSelected("unit");
+          const selectedCharacters = getSelected("character");
+   const selectedSeasons = getSelected("season");
+   const selectedImportance = getSelected("importance");
+  const searchInput = document.getElementById("story-search");
+  const searchTerm = searchInput
+  ? searchInput.value.trim().toLowerCase()
+    : "";
+
+         
+         
+
+  document.querySelectorAll(".story-card").forEach(card => {
+    const matchesSearch = (card.dataset.search || "").includes(searchTerm);
+
+const matchesEra =
+  selectedEras.length === 0 ||
+  selectedEras.includes(card.dataset.era.toLowerCase());
+    const matchesType =
+  selectedTypes.length === 0 ||
+  selectedTypes.includes(card.dataset.storyType.toLowerCase());
+     
+    const storyUnits = card.dataset.unit.toLowerCase().split(" ");
+    const matchesUnit =
+      selectedUnits.length === 0 ||
+      selectedUnits.some(unit => storyUnits.includes(unit));
+     const storyCharacters = card.dataset.characters
+      .toLowerCase()
+      .split(" ");
+     const matchesCharacters =
+      selectedCharacters.length === 0 ||
+      selectedCharacters.every(character =>
+        storyCharacters.includes(character)
       );
-   card.classList.toggle(
-  "character-filter-hidden",
-  !matchesCharacters
-);
-    });
+     const matchesSeason =
+      selectedSeasons.length === 0 ||
+      selectedSeasons.includes(card.dataset.season.toLowerCase());
+    const matchesImportance =
+      selectedImportance.length === 0 ||
+      selectedImportance.includes(card.dataset.importance);
+
+
+
+ const isVisible =
+      matchesSearch &&
+      matchesEra &&
+      matchesType &&
+      matchesUnit &&
+      matchesCharacters &&
+      matchesSeason &&
+      matchesImportance;
+
+    card.classList.toggle("character-filter-hidden", !isVisible);
+  });
 }
   
 
@@ -245,10 +292,15 @@ async function loadStories() {
   }
 }
 const filterForm = document.getElementById("guide-filter-form");
-if  (filterForm) {
+if (filterForm) {
+  filterForm.addEventListener("change", applyFilters);
   filterForm.addEventListener("reset", () => {
-    requestAnimationFrame(applyCharacterFilter);
+    requestAnimationFrame(applyFilters);
   });
+}
+const searchInput = document.getElementById("story-search");
+if (searchInput) {
+  searchInput.addEventListener("input", applyFilters);
 }
 loadStories();
 const themeToggle = document.querySelector(".theme-toggle");
