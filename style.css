@@ -50,7 +50,7 @@ body {
       gap: 8px;
       padding: 12px 10px;
       color: #ffffff;
-      background-color: #60447D;
+      background: #60447D;
       font-size: 14px;
       display: flex;
       border: 1px solid transparent;
@@ -246,7 +246,7 @@ overflow-wrap: break-word;
       height: 25px;
       object-fit: cover;
       border-radius: 50%;
-      border: 1px solid #dccae8
+      border: 1px solid #ffffff
 }
 
 
