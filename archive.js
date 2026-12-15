@@ -38,14 +38,14 @@ function populateCharacterFilters(characters) {
 function applyFilters() {
   const getSelected = name => [
     ...document.querySelectorAll (
-     'input[name="${name}"]:checked'
+      `input[name="${name}"]:checked`
       )
   
     
     ].map(input => input.value.toLowerCase());
 
   const selectedEras = getSelected("era");
-  const selectedEras = getSelected("storyType");
+  const selectedTypes = getSelected("storyType");
     const selectedUnits = getSelected("unit");
           const selectedCharacters = getSelected("character");
    const selectedSeasons = getSelected("season");
@@ -115,7 +115,7 @@ function createStoryCard(story, charactersById) {
   ? story.unit.join(" ")
     : (story.unit || "");
 
-  constcharacterNames = (story.characters || []).map(id => {
+  const characterNames = (story.characters || []).map(id => {
     const character = charactersById.get(id);
     return character ? character.name : id;
   });
