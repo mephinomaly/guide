@@ -25,12 +25,19 @@ header {
     
 }
 
+
 body {
        background-color: #F4F4ED;
   margin: 0;
       font-family: "Arial", serif
       
       
+}
+.guide-nav {
+      align-items: center;
+      width: 90%;
+      box-sizing: border-box;
+      background: #47266E
 }
 
 .intro-title {
