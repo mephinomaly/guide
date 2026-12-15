@@ -1,6 +1,4 @@
-.keyTakeaways {
-      font-color: #000000
-}
+
 
 h1 {
       color: #EBFCFB;
@@ -314,7 +312,7 @@ overflow-wrap: break-word;
                   position: relative;
       border-top: none;
       padding: 12px 14px 14px;
-      color: #2e0959;
+      color: #000000;
 font-size: 10px;
       line-height: 1.5;
                   min-width: 0
