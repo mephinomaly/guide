@@ -40,7 +40,11 @@ body {
       background: #47266E;
       margin: 25px auto;
       padding: 8px;
-      justify-content: space-around
+      justify-content: space-around;
+      display: flex;
+      border: 1px solid #EBFCFB;
+      outline: 1px solid #EBFCFB;
+      outline-offset: 4px
 }
 
 .intro-title {
