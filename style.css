@@ -65,8 +65,8 @@ body {
 }
 .nav-link:hover, 
 .nav-link.active {
-      background: #47266e;
-      box-shadow: 0 0 10px #60447d
+      background: #47266e
+      
     
 
 }
