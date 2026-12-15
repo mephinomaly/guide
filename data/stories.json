@@ -35,6 +35,13 @@
       "unit": "akatsuki",
       "agency": "rhythm-link",
       "image": "./images/keito.png"
+    },
+     {
+      "id": "esu",
+      "name": "Esu",
+      "unit": "specialpri",
+      "agency": null,
+      "image": "./images/esu.png"
     }
   ],
 
