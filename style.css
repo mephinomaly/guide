@@ -20,7 +20,8 @@ header {
   margin: 0;
   padding: 1px;
       position: relative;
-      font-family: "Lemon", serif;
+      font-family: "Lemon", san-serif;
+      text-align: left
 }
 
 body {
