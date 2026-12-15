@@ -1,3 +1,5 @@
+let stories = [];
+let charactersById = new Map();
 function createElement(tag, className, text) {
   const element = document.createElement(tag);
   if (className) {
@@ -35,70 +37,105 @@ function populateCharacterFilters(characters) {
   });
 
 }
-function applyFilters() {
+function renderStories() {
+  const grid = document.getElementById("story-grid");
+
   const getSelected = name => [
-    ...document.querySelectorAll (
+    ...document.querySelectorAll(
       `input[name="${name}"]:checked`
-      )
-  
-    
-    ].map(input => input.value.toLowerCase());
+    )
+  ].map(input => input.value.toLowerCase());
 
   const selectedEras = getSelected("era");
   const selectedTypes = getSelected("storyType");
-    const selectedUnits = getSelected("unit");
-          const selectedCharacters = getSelected("character");
-   const selectedSeasons = getSelected("season");
-   const selectedImportance = getSelected("importance");
+  const selectedUnits = getSelected("unit");
+  const selectedCharacters = getSelected("character");
+  const selectedSeasons = getSelected("season");
+  const selectedImportance = getSelected("importance");
+
   const searchInput = document.getElementById("story-search");
-  const searchTerm = searchInput
-  ? searchInput.value.trim().toLowerCase()
+  const search = searchInput
+    ? searchInput.value.trim().toLowerCase()
     : "";
 
-         
-         
+  const filteredStories = stories.filter(story => {
+    const storyCharacters = (story.characters || [])
+      .map(id => charactersById.get(id))
+      .filter(Boolean);
 
-  document.querySelectorAll(".story-card").forEach(card => {
-    const matchesSearch = (card.dataset.search || "").includes(searchTerm);
+    const characterNames = storyCharacters.map(
+      character => character.name
+    );
+    const searchableText = [
+      story.title,
+      story.era,
+      story.storyType,
+      story.storyTypeTitle,
+      story.season,
+      story.summary,
+      ...(story.keyTakeaways || []),
+      ...(story.characters || []),
+      ...characterNames,
+      ...(Array.isArray(story.unit)
+        ? story.unit
+        : [story.unit || ""])
+    ].join(" ").toLowerCase();
 
-const matchesEra =
-  selectedEras.length === 0 ||
-  selectedEras.includes(card.dataset.era.toLowerCase());
+    const matchesSearch = searchableText.includes(search);
+    const matchesEra =
+      selectedEras.length === 0 ||
+      selectedEras.includes((story.era || "").toLowerCase());
     const matchesType =
-  selectedTypes.length === 0 ||
-  selectedTypes.includes(card.dataset.storyType.toLowerCase());
-     
-    const storyUnits = card.dataset.unit.toLowerCase().split(" ");
+      selectedTypes.length === 0 ||
+      selectedTypes.includes((story.storyType || "").toLowerCase());
+    const storyUnits = [
+      ...(Array.isArray(story.unit)
+        ? story.unit
+        : [story.unit || ""]),
+      ...storyCharacters.map(character => character.unit || "")
+    ].map(unit => unit.toLowerCase()).filter(Boolean);
     const matchesUnit =
       selectedUnits.length === 0 ||
       selectedUnits.some(unit => storyUnits.includes(unit));
-     const storyCharacters = card.dataset.characters
-      .toLowerCase()
-      .split(" ");
-     const matchesCharacters =
-      selectedCharacters.length === 0 ||
-      selectedCharacters.every(character =>
-        storyCharacters.includes(character)
-      );
-     const matchesSeason =
+    const matchesCharacters = selectedCharacters.every(id =>
+      (story.characters || []).includes(id)
+    );
+    const matchesSeason =
       selectedSeasons.length === 0 ||
-      selectedSeasons.includes(card.dataset.season.toLowerCase());
+      selectedSeasons.includes((story.season || "").toLowerCase());
     const matchesImportance =
       selectedImportance.length === 0 ||
-      selectedImportance.includes(card.dataset.importance);
-
-
-
- const isVisible =
+      selectedImportance.includes(String(story.importance));
+    return (
       matchesSearch &&
       matchesEra &&
       matchesType &&
       matchesUnit &&
       matchesCharacters &&
       matchesSeason &&
-      matchesImportance;
-
-    card.classList.toggle("character-filter-hidden", !isVisible);
+      matchesImportance
+    );
+  });
+  const resultCount = document.getElementById("story-result-count");
+  if (resultCount) {
+    resultCount.textContent =
+      filteredStories.length +
+      (filteredStories.length === 1 ? " story found" : " stories found");
+  }
+  grid.replaceChildren();
+  if (filteredStories.length === 0) {
+    grid.appendChild(
+      createElement(
+        "p",
+        "empty-state",
+        "No stories found. Try changing your search or filters."
+      )
+    );
+    return;
+  }
+  filteredStories.forEach(story => {
+    const card = createStoryCard(story, charactersById);
+    grid.appendChild(card);
   });
 }
   
@@ -106,30 +143,7 @@ const matchesEra =
 
 function createStoryCard(story, charactersById) {
   const card = createElement("article", "story-card");
-  card.dataset.characters = (story.characters || []).join(" ");
-  card.dataset.era = story.era || "";
-  card.dataset.storyType = story.storyType || "";
-  card.dataset.season = story.season || "";
-  card.dataset.importance = String(story.importance || "");
-  card.dataset.unit = Array.isArray(story.unit)
-  ? story.unit.join(" ")
-    : (story.unit || "");
-
-  const characterNames = (story.characters || []).map(id => {
-    const character = charactersById.get(id);
-    return character ? character.name : id;
-  });
-  card.dataset.search = [
-    story.title,
-    story.era,
-    story.storyType,
-    story.storyTypeTitle,
-    story.season,
-    ...(story.keyTakeaways || []),
-    ...(story.characters || []),
-    ...characterNames,
-    ...(Array.isArray(story.unit) ? story.unit : [story.unit || ""])
-    ].join(" ").toLowerCase();
+ 
  
   const imageWrapper = createElement("div", "card-pair-wrapper");
   const imageStick = createElement("div", "card-pair-stick");
@@ -266,24 +280,30 @@ function createStoryCard(story, charactersById) {
 }
 async function loadStories() {
   const grid = document.getElementById("story-grid");
+
   try {
     const response = await fetch("./data/stories.json");
+
     if (!response.ok) {
       throw new Error("Could not load stories.json: " + response.status);
     }
+
     const data = await response.json();
-    populateCharacterFilters(data.characters || []);
-    const charactersById = new Map(
-      (data.characters || []).map(character => [
+
+    stories = data.stories || [];
+
+    const characters = data.characters || [];
+
+    populateCharacterFilters(characters);
+
+    charactersById = new Map(
+      characters.map(character => [
         character.id,
         character
       ])
     );
-    grid.replaceChildren();
-    (data.stories || []).forEach(story => {
-      const card = createStoryCard(story, charactersById);
-      grid.appendChild(card);
-    });
+
+    renderStories();
 
   } catch (error) {
     console.error(error);
@@ -293,14 +313,19 @@ async function loadStories() {
 }
 const filterForm = document.getElementById("guide-filter-form");
 if (filterForm) {
-  filterForm.addEventListener("change", applyFilters);
+  filterForm.addEventListener("change", renderStories);
+
   filterForm.addEventListener("reset", () => {
-    requestAnimationFrame(applyFilters);
+    const searchInput = document.getElementById("story-search");
+    if (searchInput) {
+      searchInput.value = "";
+    }
+    requestAnimationFrame(renderStories);
   });
 }
 const searchInput = document.getElementById("story-search");
 if (searchInput) {
-  searchInput.addEventListener("input", applyFilters);
+  searchInput.addEventListener("input", renderStories);
 }
 loadStories();
 const themeToggle = document.querySelector(".theme-toggle");
