@@ -57,10 +57,11 @@ body {
       border: 1px solid transparent;
       transition: 0.2s ease
 }
-.nav-link:hover, .nav-link.active {
+.nav-link:hover, 
+.nav-link.active {
       background: #dccae8;
       border: 1px solid #bc9ec1;
-      box-shadow: 0 0 10px #dccae8
+      
 }
 .nav-ornate {
       font-size: 10px;
