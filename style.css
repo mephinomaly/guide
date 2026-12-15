@@ -50,7 +50,7 @@ body {
       gap: 8px;
       padding: 12px 10px;
       color: #ffffff;
-      background: #60447D;
+      background: #47266e;
       font-size: 14px;
       display: flex;
       border: 1px solid transparent;
@@ -62,8 +62,8 @@ body {
 }
 .nav-link:hover, 
 .nav-link.active {
-      background: #dccae8;
-      box-shadow: 0 0 10px #dccae8
+      background: #47266e;
+      box-shadow: 0 0 10px #60447d
     
       
 }
