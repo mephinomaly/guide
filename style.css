@@ -240,7 +240,7 @@ font-size: 18px;
       padding: 10px
 }
 .story-card {
-background-color: #d9d3e0;
+background-color: #3b65a4;
       border: 1px solid #dccae8;
       border-radius: 8px;
          display: grid;
@@ -252,8 +252,8 @@ background-color: #d9d3e0;
             box-sizing: border-box;
       padding: 0;
       outline-style: solid;
-  outline-color: #47266E;
-       border: 1px
+
+      
      
 
       
