@@ -60,17 +60,15 @@ body {
       transition: 0.2s ease;
       flex: 1;
       justify-content: center;
-       border-radius: 8px
+       border-radius: 8px;
+      text-decoration: none !important
 }
 .nav-link:hover, 
 .nav-link.active {
       background: #47266e;
       box-shadow: 0 0 10px #60447d
     
-      
-}
-.nav-ornate {
-      font-size: 10px;
+
 }
 .nav-divider {
       display: none}
