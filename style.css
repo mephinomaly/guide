@@ -61,7 +61,8 @@ body {
       flex: 1;
       justify-content: center;
        border-radius: 8px;
-      text-decoration: none !important
+      text-decoration: none !important;
+       box-shadow: 0 0 10px #dccae8
 }
 .nav-link:hover, 
 .nav-link.active {
