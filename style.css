@@ -214,10 +214,10 @@ box-sizing: border-box;
 
 }
 .list-heading {
-font-size: 16px;
+font-size: 18px;
       text-align: center;
       color: #47266E;
-      letter-spacing: 4px;
+      letter-spacing: 1px;
       margin-bottom: 25px
 }
 .story-storyTypeTitle {
