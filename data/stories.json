@@ -28,6 +28,13 @@
       "unit": "undead",
       "agency": "rhythm-link",
       "image": "./images/adonis.png"
+    },
+      {
+      "id": "keito",
+      "name": "Keito Hasumi",
+      "unit": "akatsuki",
+      "agency": "rhythm-link",
+      "image": "./images/keito.png"
     }
   ],
 
