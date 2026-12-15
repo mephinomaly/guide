@@ -748,13 +748,18 @@ margin-bottom: 7px;
       height: 28px;
       flex-shrink: 0;
       object-fit: cover;
-      border-radius: 50%;
-      border: 1px solid #bc9ec1
+      border-radius: 0%;
+      border: none
 }
 .character-chip input:checked + .character-chip-content img {
-  outline: 2px solid #DCCAE8;
-  outline-offset: 3px
+  outline: none;
+ filter:
+       drop-shadow(1px 0 0 white)
+       drop-shadow(-1px 0 0 white)
+       drop-shadow(0 1px 0 white)
+       drop-shadow(0 -1px 0 white);
 }
+
 
 .character-chip input:checked + .character-chip-content {
   color: #DCCAE8;
