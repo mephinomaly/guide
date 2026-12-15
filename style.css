@@ -60,7 +60,7 @@ body {
       transition: 0.2s ease;
       flex: 1;
       justify-content: center;
-       border-radius: 15px
+       border-radius: 8px
 }
 .nav-link:hover, 
 .nav-link.active {
