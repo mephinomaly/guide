@@ -754,8 +754,9 @@ margin-bottom: 7px;
 .character-chip input:checked + .character-chip-content img {
   outline: none;
  filter:
-       drop-shadow(0 0 0.8px white)
-    drop-shadow(0 0 0.8px white);
+    drop-shadow(0 0 1px white)
+    drop-shadow(0 0 1px white)
+    drop-shadow(0 0 1px white);
   transform: scale(1.08)
 }
 .character-chip-content img {
