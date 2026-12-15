@@ -60,6 +60,29 @@ function applyCharacterFilter() {
 function createStoryCard(story, charactersById) {
   const card = createElement("article", "story-card");
   card.dataset.characters = (story.characters || []).join(" ");
+  card.dataset.era = story.era || "";
+  card.dataset.storyType = story.storyType || "";
+  card.dataset.season = story.season || "";
+  card.dataset.importance = String(story.importance || "");
+  card.dataset.unit = Array.isArray(story.unit)
+  ? story.unit.join(" ")
+    : (story.unit || "");
+
+  constcharacterNames = (story.characters || []).map(id => {
+    const character = charactersById.get(id);
+    return character ? character.name : id;
+  });
+  card.dataset.search = [
+    story.title,
+    story.era,
+    story.storyType,
+    story.storyTypeTitle,
+    story.season,
+    ...(story.keyTakeaways || []),
+    ...(story.characters || []),
+    ...characterNames,
+    ...(Array.isArray(story.unit) ? story.unit : [story.unit || ""])
+    ].join(" ").toLowerCase();
  
   const imageWrapper = createElement("div", "card-pair-wrapper");
   const imageStick = createElement("div", "card-pair-stick");
