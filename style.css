@@ -49,9 +49,10 @@ body {
 .nav-link {
       align-items: center;
       gap: 8px;
-      padding: 10px;
+      padding: 6px;
       color: #EBFCFB;
-      font-size: 16px
+      font-size: 16px;
+      display: flex
 }
 
 .intro-title {
