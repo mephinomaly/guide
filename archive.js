@@ -116,12 +116,24 @@ function renderStories() {
       matchesImportance
     );
   });
-  const resultCount = document.getElementById("story-result-count");
-  if (resultCount) {
-    resultCount.textContent =
-      filteredStories.length +
-      (filteredStories.length === 1 ? " story found" : " stories found");
+ const resultCount = document.getElementById("story-result-count");
+if (resultCount) {
+  const hasSearch = search !== "";
+  const hasFilters =
+    selectedEras.length > 0 ||
+    selectedTypes.length > 0 ||
+    selectedUnits.length > 0 ||
+       selectedCharacters.length > 0 ||
+       selectedSeasons.length > 0 ||
+       selectedImportance.length > 0;
+  if (!hasSearch && !hasFilters) {
+    resultCount.textContent = filteredStories.length +
+          (filteredStories.length === 1 ? " story available" : " stories available");
+  } else {
+    resultCount.textContent = filteredStories.length +
+               (filteredStories.length === 1 ? " story found" : " stories found");
   }
+}
   grid.replaceChildren();
   if (filteredStories.length === 0) {
     grid.appendChild(
