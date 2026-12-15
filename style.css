@@ -44,7 +44,7 @@ body {
       display: flex;
       gap: 12px;
       max-width: 1100px;
-      border-radius: 25px
+    
 }
 .nav-link {
       align-items: center;
@@ -60,7 +60,7 @@ body {
       transition: 0.2s ease;
       flex: 1;
       justify-content: center;
-       border-radius: 25px
+       border-radius: 15px
 }
 .nav-link:hover, 
 .nav-link.active {
@@ -82,7 +82,7 @@ body {
             gap: 10x
       }
       .nav-link {
-            font-size: 10px;
+            font-size: 14px;
             padding: 10px;
             gap: 4px
       }
