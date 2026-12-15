@@ -36,13 +36,11 @@ body {
 
   margin: 0;
       font-family: "Arial", serif
-
+}
       html {
       scroll-behavior: smooth
 }
-     html {
-      scroll-behavior: smooth
-} 
+   
 }
 .guide-nav {
       align-items: center;
