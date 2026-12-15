@@ -77,8 +77,8 @@ body {
 
 .logo {
       width: 90%;
-      max-width: 100px;
-      margin: 25px auto 15px;
+      max-width: 75px;
+      margin: 10px auto 5px;
       text-align: center
 }
 .logo img {
