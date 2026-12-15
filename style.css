@@ -37,35 +37,41 @@ body {
       align-items: center;
       width: 90%;
       box-sizing: border-box;
-      background: #47266E;
+      
       margin: 25px auto;
       padding: 8px;
       justify-content: space-between;
       display: flex;
-      border: 1px solid #EBFCFB;
-      outline: 1px solid #EBFCFB;
-      outline-offset: 4px;
+      gap: 12px;
       max-width: 1100px
 }
 .nav-link {
       align-items: center;
       gap: 8px;
-      padding: 6px;
+      padding: 12px 10px;
       color: #EBFCFB;
-      font-size: 16px;
+      font-size: 14px;
       display: flex;
       border: 1px solid transparent;
-      transition: 0.2s ease
+       outline: 1px solid #60447D;
+  outline-offset: 3px;
+      transition: 0.2s ease;
+      flex: 1;
+      justify-content: center
 }
 .nav-link:hover, 
 .nav-link.active {
       background: #dccae8;
+      box-shadow: 0 0 10px #dccae8
     
       
 }
 .nav-ornate {
       font-size: 10px;
 }
+.nav-divider {
+      display: none}
+
 
 .intro-title {
         background-color: #47266E;
