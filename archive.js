@@ -270,25 +270,7 @@ function createStoryCard(story, charactersById) {
     createElement("p", null, story.summary || "")
   );
   content.appendChild(summary);
-  card.appendChild(content);
-  if (Array.isArray(story.keyTakeaways) &&
-      story.keyTakeaways.length > 0) {
-
-    const facts = createElement("div", "story-facts");
-
-    facts.appendChild(
-      createElement("b", null, "Key Takeaways")
-    );
-    const list = createElement("ul");
-    story.keyTakeaways.forEach(point => {
-      list.appendChild(createElement("li", null, point));
-    });
-
-    facts.appendChild(list);
-    card.appendChild(facts);
-  }
-
-  return card;
+ 
 }
 async function loadStories() {
   const grid = document.getElementById("story-grid");
