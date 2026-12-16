@@ -34,14 +34,10 @@ html {
 }
 
 body {
-  background-image: url("images/bg2.jpg");
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  background-size: cover;
-  background-position: center;
+  background-color: #8B65A4;
 
   margin: 0;
-  font-family: "Arial", serif;
+  font-family: "Arial", serif
 }
 
 .guide-nav {
