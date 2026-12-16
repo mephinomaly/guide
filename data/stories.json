@@ -63,6 +63,13 @@
       "unit": "Eden",
       "agency": null,
       "image": "./images/nagisa.webp"
+    },
+     {
+      "id": "mika",
+      "name": "Mika Kagehira",
+      "unit": "Valkyrie",
+      "agency": null,
+      "image": "./images/mika.webp"
     }
   ],
 
