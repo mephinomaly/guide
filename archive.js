@@ -270,7 +270,8 @@ function createStoryCard(story, charactersById) {
     createElement("p", null, story.summary || "")
   );
   content.appendChild(summary);
- const links = createElement("div", "story-card-links");
+  card.appendChild(content);
+    const links = createElement("div", "story-card-links");
   const translationButton = document.createElement("a");
   translationButton.className = "nav-link";
   if (story.translator) {
