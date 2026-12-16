@@ -70,6 +70,13 @@
       "unit": "Valkyrie",
       "agency": null,
       "image": "./images/mika.webp"
+    },
+     {
+      "id": "ritsu",
+      "name": "Ritsu Sakuma",
+      "unit": "Knights",
+      "agency": null,
+      "image": "./images/ritsu.webp"
     }
   ],
 
