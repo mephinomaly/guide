@@ -276,9 +276,9 @@ function createStoryCard(story, charactersById) {
   translationButton.className = "nav-link";
   if (story.translator) {
   translationButton.textContent =
-    "Read Translation by " + story.translator;
+    "Translation by " + story.translator;
 } else {
-  translationButton.textContent = "Read Translation";
+  translationButton.textContent = "Translation";
 }
   translationButton.href = story.translationUrl || "#";
   translationButton.target = "_blank";
