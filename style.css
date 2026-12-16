@@ -319,7 +319,7 @@ overflow-wrap: break-word;
       align-items: center
 }
 
-.story-card-links .nav-links {
+.story-card-links .nav-link {
       width: 75%;
       height: 32px;
       flex: none;
