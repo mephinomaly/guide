@@ -19,7 +19,7 @@ h2 {
 }
 
 header {
-           background-color: #f6f6f6;
+           background-color: # #47266E;
   margin: 0;
   padding: 1px;
       position: relative;
@@ -34,7 +34,7 @@ html {
 }
 
 body {
-  background-color: #8B65A4;
+  background-color: #f6f6f6;
 
   margin: 0;
   font-family: "Arial", serif
