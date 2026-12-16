@@ -1,5 +1,8 @@
 
-
+.story-summary b {
+  font-size: 14px;
+  color: #47266E
+}
 h1 {
       color: #EBFCFB;
   font-size: 18px;
