@@ -815,7 +815,13 @@ margin-bottom: 7px;
 }
 .importance-chips .filter-chip > span {
       text-align: center;
-      min-width: 24px
+      min-width: 24px;
+      font-size: 20px;
+      line-height: 1;
+      padding: 4px 10px;
+      display: flex;
+      align-items: center;
+      justify-content; center
 }
 .guide-filter-grid {
   display: grid;
