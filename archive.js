@@ -271,7 +271,7 @@ function createStoryCard(story, charactersById) {
   );
   content.appendChild(summary);
  const links = createElement("div", "story-card-links");
-  const TranslationButton = document.createElement("a");
+  const translationButton = document.createElement("a");
   translationButton.className = "nav-link";
   if (story.translator) {
   translationButton.textContent =
@@ -279,7 +279,7 @@ function createStoryCard(story, charactersById) {
 } else {
   translationButton.textContent = "Read Translation";
 }
-  translationButton.href = story.translationUrl || "a";
+  translationButton.href = story.translationUrl || "#";
   translationButton.target = "_blank";
   translationButton.rel = "noopener noreferrer";
   const pointersButton = document.createElement("a");
@@ -290,7 +290,7 @@ function createStoryCard(story, charactersById) {
   links.appendChild(pointersButton);
   card.appendChild(links);
 
-  return cards;
+  return card;
 }
 async function loadStories() {
   const grid = document.getElementById("story-grid");
