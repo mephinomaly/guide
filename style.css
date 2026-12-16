@@ -245,7 +245,7 @@ font-size: 18px;
 }
 .story-card {
 background-color: #f6f6f6;
-      border: 1px solid #dccae8;
+      border: 1px solid #8B65A4;
       border-radius: 8px;
          display: grid;
        grid-template-columns: 47% minmax(0,1fr);
