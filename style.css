@@ -329,7 +329,8 @@ overflow-wrap: break-word;
       box-sizing: border-box;
       text-align: center;
       align-items: center;
-      display: flex
+      display: flex;
+      white-space: nowrap
 }
             .story-facts {
       grid-column: 2;
