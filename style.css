@@ -321,12 +321,14 @@ overflow-wrap: break-word;
 
 .story-card-links .nav-links {
       width: 75%;
+      height: 32px;
       flex: none;
       font-size: 9px;
       padding: 6px 8px;
       gap: 3px;
       box-sizing: border-box;
-      text-align: center
+      text-align: center;
+      align-items: center
 }
             .story-facts {
       grid-column: 2;
