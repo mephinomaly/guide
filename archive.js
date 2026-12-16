@@ -270,7 +270,24 @@ function createStoryCard(story, charactersById) {
     createElement("p", null, story.summary || "")
   );
   content.appendChild(summary);
- 
+ const links = createElement("div", "story-card-links");
+  const TranslationButton = document.createElement("a");
+  translationButton.className = "nav-link";
+  translationButton.textContent = story.translator
+  ? "Read Translation by " + story.translator
+  : "Read Translation";
+  translationButton.href = story.translationUrl || "a";
+  translationButton.target = "_blank";
+  translationButton.rel = "noopener noreferrer";
+  const pointersButton = document.createElement("a");
+  pointersButton.className = "nav-link";
+  pointersButton.textContent = "Rei Pointers";
+  pointersButton.href = story.reiPointersUrl || "#";
+  links.appendChild(translationButton);
+  links.appendChild(pointersButton);
+  card.appendChild(links);
+
+  return cards;
 }
 async function loadStories() {
   const grid = document.getElementById("story-grid");
