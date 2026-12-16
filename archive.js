@@ -286,8 +286,9 @@ function createStoryCard(story, charactersById) {
   pointersButton.className = "nav-link";
   pointersButton.textContent = "Rei Pointers";
   pointersButton.href = story.reiPointersUrl || "#";
+   links.appendChild(pointersButton);
   links.appendChild(translationButton);
-  links.appendChild(pointersButton);
+ 
   card.appendChild(links);
 
   return card;
