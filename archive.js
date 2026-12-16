@@ -233,14 +233,14 @@ function createStoryCard(story, charactersById) {
     story.storyTypeTitle || story.storyType || ""
   )
 );
-  const importance = Number(story.importance) || 0;
-  content.appendChild(
-    createElement(
-      "p",
-      "story-stars",
-      "⟡".repeat(Math.max(0, Math.min(5, importance)))
-    )
-  );
+const importance = Math.max(0, Math.min(5, Number(story.importance) || 0));
+content.appendChild(
+  createElement(
+    "p",
+    "story-stars",
+    "✦".repeat(importance) + "✧".repeat(5 - importance)
+  )
+);
   const characterContainer = createElement(
     "div",
     "story-characters"
