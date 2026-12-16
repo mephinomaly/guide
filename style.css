@@ -307,6 +307,26 @@ overflow-wrap: break-word;
            color: #000000;
       margin-top: 4px
 }
+
+.story-card-links {
+      grid-column: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 4px 14px 12px;
+      box-sizing: border-box;
+      align-items: center
+}
+
+.story-card-links .nav-links {
+      width: 75%;
+      flex: none;
+      font-size: 9px;
+      padding: 6px 8px;
+      gap: 3px;
+      box-sizing: border-box;
+      text-align: center
+}
             .story-facts {
       grid-column: 2;
                   position: relative;
@@ -423,6 +443,14 @@ font-size: 10px;
   margin: 0 auto;
   box-sizing: border-box
 }
+      .story-card-links {
+            padding: 4px 8px 10px
+      }
+      .story-card-links .nav-link {
+            width: 85%;
+            font-size: 8px;
+            padding: 6px 4px
+      }
   h1 {
     font-size: 16px;
   }
