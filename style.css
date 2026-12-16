@@ -3,9 +3,7 @@
   font-size: 14px;
   color: #47266E
 }
-.story-search {
-  font-size: 18px
-}
+
 h1 {
       color: #EBFCFB;
   font-size: 18px;
@@ -707,9 +705,9 @@ margin-bottom: 7px;
 }
 .guide-filter-section legend {
       color: #dccae8;
-       font-size: 10px;
+       font-size: 14px;
       font-weight: bold;
-      letter-spacing: 2px;
+      letter-spacing: 1px;
       padding: 0 5px
 }
 
