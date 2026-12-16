@@ -180,10 +180,10 @@ body {
       align-items: center
 }
 .scale-stars {
-  color: #EBFCFB;
-  font-size: 22px;
-  letter-spacing: 2px;
-  margin: 0 0 8px;
+
+  font-size: 26px;
+  letter-spacing: 4px;
+  margin: 0 0 6px;
       height: 22px;
       display: flex;
       justify-content: center;
