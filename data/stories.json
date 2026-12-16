@@ -83,6 +83,8 @@
       "season": "spring",
       "importance": 5,
       "summary": "yap",
+      "translationUrl": null,
+      "reiPointersUrl": "rei-pointers/eg.html",
       "image": "./images/resurrectionreiub.png",
       "hoverImage": "./images/resurrectionreib.png",
       "url": null
