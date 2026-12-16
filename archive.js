@@ -273,9 +273,12 @@ function createStoryCard(story, charactersById) {
  const links = createElement("div", "story-card-links");
   const TranslationButton = document.createElement("a");
   translationButton.className = "nav-link";
-  translationButton.textContent = story.translator
-  ? "Read Translation by " + story.translator
-  : "Read Translation";
+  if (story.translator) {
+  translationButton.textContent =
+    "Read Translation by " + story.translator;
+} else {
+  translationButton.textContent = "Read Translation";
+}
   translationButton.href = story.translationUrl || "a";
   translationButton.target = "_blank";
   translationButton.rel = "noopener noreferrer";
