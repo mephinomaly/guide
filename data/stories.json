@@ -42,6 +42,27 @@
       "unit": "specialpri",
       "agency": null,
       "image": "./images/esu.png"
+    },
+     {
+      "id": "mayoi",
+      "name": "Mayoi Ayase",
+      "unit": "ALKALOID",
+      "agency": null,
+      "image": "./images/mayoi.webp"
+    },
+     {
+      "id": "kohaku",
+      "name": "Kohaku Oukawa",
+      "unit": "CrazyB",
+      "agency": null,
+      "image": "./images/kohaku.webp"
+    },
+     {
+      "id": "nagisa",
+      "name": "Nagisa Ran",
+      "unit": "Eden",
+      "agency": null,
+      "image": "./images/nagisa.webp"
     }
   ],
 
