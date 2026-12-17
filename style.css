@@ -227,7 +227,10 @@ font-size: 18px;
       text-align: center;
       color: #47266E;
       letter-spacing: 1px;
-      margin-bottom: 10px
+      margin-bottom: 10px;
+  font-style: italic;
+  font-weight: bold
+}
 }
 .story-storyTypeTitle {
       color: #000000;
@@ -256,6 +259,7 @@ background-color: #f6f6f6;
             box-sizing: border-box;
       padding: 0;
       outline-style: solid;
+  
 
       
      
@@ -278,8 +282,8 @@ overflow-wrap: break-word;
       color: #2e0959;
       font-size: 14px;
       margin: 0 0 5px;
-  font-style: italic;
-  font-weight: bold
+  
+  
 }
 
 .story-stars {
