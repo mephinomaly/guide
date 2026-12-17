@@ -1,8 +1,7 @@
 
 .story-summary b {
   font-size: 14px;
-  color: #47266E;
-  text-align: justify
+  color: #47266E
 }
 
 h1 {
@@ -308,7 +307,9 @@ overflow-wrap: break-word;
      color: #2e0959;
       font-size: 12px;
       line-height: 1.5;
-      font-weight: italics
+      font-weight: italics;
+  text-align: justify
+  
 }
 .story-summary p {
            color: #000000;
