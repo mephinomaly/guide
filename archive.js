@@ -264,7 +264,12 @@ content.appendChild(
   });
 
   content.appendChild(characterContainer);
+  const summary = createElement("div", "story-summary");
   
+  summary.appendChild(
+    createElement("p", null, story.summary || "")
+  );
+  content.appendChild(summary);
   card.appendChild(content);
     const links = createElement("div", "story-card-links");
   const translationButton = document.createElement("a");
