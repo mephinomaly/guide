@@ -2,7 +2,7 @@
 .story-summary b {
   font-size: 14px;
   color: #8c8c8c;
-  font-weight: bold
+
 }
 
 h1 {
@@ -321,9 +321,10 @@ overflow-wrap: break-word;
 }
 
 .story-summary p {
-           color: #000000;
+            color: #8c8c8c;
       margin-top: 4px;
-  text-align: justify
+  text-align: justify;
+  font-weight: bold
 }
 
 .story-card-links {
