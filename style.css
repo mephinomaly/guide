@@ -308,12 +308,13 @@ overflow-wrap: break-word;
       font-size: 12px;
       line-height: 1.5;
       font-weight: italics;
-  text-align: justify
+  
   
 }
 .story-summary p {
            color: #000000;
-      margin-top: 4px
+      margin-top: 4px;
+  text-align: justify
 }
 
 .story-card-links {
