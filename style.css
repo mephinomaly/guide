@@ -818,10 +818,10 @@ margin-bottom: 7px;
 .character-chip input:checked + .character-chip-content img {
       outline: none;
   filter:
-    drop-shadow(2px 0 0 #8B65A4)
-    drop-shadow(-2px 0 0 #8B65A4)
-    drop-shadow(0 2px 0 #8B65A4)
-    drop-shadow(0 -2px 0 #8B65A4);
+    drop-shadow(3px 0 0 #8B65A4)
+    drop-shadow(-3px 0 0 #8B65A4)
+    drop-shadow(0 3px 0 #8B65A4)
+    drop-shadow(0 -3px 0 #8B65A4);
 }
 .character-chip-content img {
       transition: filter 0.2s ease, transform 0.2s ease}
