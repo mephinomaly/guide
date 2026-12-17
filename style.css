@@ -220,7 +220,8 @@ border: none;
 box-sizing: border-box;
       max-width: 1350px;
       margin: 35px auto;
-      padding: 15px
+      padding: 15px;
+  
 
 }
 .list-heading {
@@ -259,6 +260,7 @@ background-color: #f6f6f6;
             box-sizing: border-box;
       padding: 0;
       outline-style: solid;
+  min-height: 420px
 
 }
 @media screen and (max-width: 600px) {
