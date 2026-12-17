@@ -259,17 +259,16 @@ background-color: #f6f6f6;
             box-sizing: border-box;
       padding: 0;
       outline-style: solid;
-  
 
-      
-     
-
-      
-  
-    
-
-      
 }
+@media screen and (max-width: 600px) {
+  .story-card {
+  display: grid;
+  grid-template-columns: 43% minmax(0, 1fr);
+  grid-template-rows: auto;
+  gap: 0;
+  padding: 0;
+}}
 
 .story-content {
 grid-column: 2;
@@ -559,7 +558,12 @@ font-size: 10px;
   }
 
   .story-card > .card-pair-wrapper {
-    padding: 3px;
+    grid-column: 1;
+  grid-row: 1 / 4;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  align-self: stretch
   }
 
   .card-pair-stick {
