@@ -232,9 +232,9 @@ font-size: 18px;
 
 }
 .story-storyTypeTitle {
-      color: red !important;
+      color: #000000;
             font-size: 10px;
-      margin: -2px 0 8px;
+      margin: -2px 0 4px;
       letter-spacing: 1px;
       font-weight: bold;
 }
@@ -291,7 +291,7 @@ overflow-wrap: break-word;
       color: #47266E;
             font-size: 13px;
       letter-spacing: 2px;
-      margin: 0 0 12px
+      margin: 0 0 10px
 }
 
 .story-characters {
@@ -318,6 +318,7 @@ overflow-wrap: break-word;
   
   
 }
+
 .story-summary p {
            color: #000000;
       margin-top: 4px;
