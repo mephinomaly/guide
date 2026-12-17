@@ -37,12 +37,27 @@
       "image": "./images/keito.webp"
     },
      {
-      "id": "esu",
-      "name": "Esu",
-      "unit": "specialpri",
-      "agency": null,
-      "image": "./images/esu.png"
+      "id": "kuro",
+      "name": "Kuro Kiryu",
+      "unit": "akatsuki",
+      "agency": "rhythm-link",
+      "image": "./images/kuro.webp"
     },
+    {
+      "id": "souma",
+      "name": "Souma Kanzaki",
+      "unit": "akatsuki",
+      "agency": "rhythm-link",
+      "image": "./images/souma.webp"
+    },
+    {
+      "id": "chiaki",
+      "name": "Chiaki Morisawa",
+      "unit": "ryuseitai",
+      "agency": "rhythm-link",
+      "image": "./images/chiaki.webp"
+    },
+    
      {
       "id": "mayoi",
       "name": "Mayoi Ayase",
