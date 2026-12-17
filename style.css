@@ -259,8 +259,8 @@ background-color: #f6f6f6;
   overflow: hidden;
             box-sizing: border-box;
       padding: 0;
-      outline-style: solid;
-  min-height: 420px
+      outline-style: solid
+
 
 }
 @media screen and (max-width: 600px) {
