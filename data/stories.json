@@ -61,37 +61,44 @@
      {
       "id": "mayoi",
       "name": "Mayoi Ayase",
-      "unit": "ALKALOID",
+      "unit": "alkaloid",
       "agency": null,
       "image": "./images/mayoi.webp"
     },
      {
       "id": "kohaku",
       "name": "Kohaku Oukawa",
-      "unit": "CrazyB",
+      "unit": "crazyb",
       "agency": null,
       "image": "./images/kohaku.webp"
     },
      {
       "id": "nagisa",
       "name": "Nagisa Ran",
-      "unit": "Eden",
+      "unit": "eden",
       "agency": null,
       "image": "./images/nagisa.webp"
     },
      {
       "id": "mika",
       "name": "Mika Kagehira",
-      "unit": "Valkyrie",
+      "unit": "valkyrie",
       "agency": null,
       "image": "./images/mika.webp"
     },
      {
       "id": "ritsu",
       "name": "Ritsu Sakuma",
-      "unit": "Knights",
+      "unit": "knights",
       "agency": null,
       "image": "./images/ritsu.webp"
+    },
+    {
+      "id": "madara",
+      "name": "Madara Mikejima",
+      "unit": "mam",
+      "agency": null,
+      "image": "./images/madara.webp"
     }
   ],
 
@@ -154,9 +161,14 @@
        "storyTypeTitle": "Event",
       "characters": [
         "rei",
-        "keito",
         "kaoru",
-        "koga"
+        "koga",
+         "adonis"
+        "keito",
+        "kuro",
+        "souma",
+        "madara"
+     
       ],
       "season": "spring",
       "importance": 5,
