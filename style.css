@@ -447,14 +447,14 @@ font-size: 10px;
   .card-pair-wrapper:hover .card-bloomed {
     z-index: 3;
     opacity: 1;
-    transform: translateX(0) scale(1) rotate(0deg);
+    transform: translateX(0) scale(1);
     filter: brightness(100%);
   }
 
   .card-pair-wrapper:hover .card-unbloomed {
     z-index: 1;
     opacity: 0;
-    transform: translateX(-18px) scale(0.95) rotate(0deg);
+    transform: translateX(-18px) scale(0.95);
     filter: brightness(70%);
   }
 
@@ -818,10 +818,10 @@ margin-bottom: 7px;
 .character-chip input:checked + .character-chip-content img {
       outline: none;
   filter:
-    drop-shadow(1px 0 0 white)
-    drop-shadow(-1px 0 0 white)
-    drop-shadow(0 1px 0 white)
-    drop-shadow(0 -1px 0 white);
+    drop-shadow(1px 0 0 #8B65A4)
+    drop-shadow(-1px 0 0 #8B65A4)
+    drop-shadow(0 1px 0 #8B65A4)
+    drop-shadow(0 -1px 0 #8B65A4);
 }
 .character-chip-content img {
       transition: filter 0.2s ease, transform 0.2s ease}
