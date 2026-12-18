@@ -22,7 +22,7 @@
 .rei-pointers-info {
   color: #47266e;
   white-space: pre-line;
-  margin: 12px
+  gap: 12px
 }
 .rei-pointers-dropdown[hidden] {
   display: none
