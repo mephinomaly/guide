@@ -1,4 +1,12 @@
 
+/* rei pointers*/
+
+.rei-pointers-button
+.rei-pointers-dropdown 
+.rei-pointers-info
+.rei-pointers-dropdown[hidden]
+
+/* meow*/
 .story-summary b {
   font-size: 14px;
   color: #8c8c8c;
