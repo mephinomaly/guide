@@ -287,7 +287,7 @@ content.appendChild(
   /*rei pointers*/
   const pointersButton = document.createElement("button");
   pointersButton.type = "button";
-  pointersButton.className = "nav-link rei-pointers-button"l
+  pointersButton.className = "nav-link rei-pointers-button";
   pointersButton.textContent = "Rei Pointers +";
   pointersButton.setAttribute("aria-expanded", "false");
   const pointersDropdown = createElement(
