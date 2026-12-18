@@ -298,7 +298,7 @@ overflow-wrap: break-word;
 
 .story-stars {
       color: #47266E;
-            font-size: 13px;
+            font-size: 16px;
       letter-spacing: 2px;
       margin: 0 0 10px
 }
@@ -321,7 +321,7 @@ overflow-wrap: break-word;
 
 .story-summary {
      color: #2e0959;
-      font-size: 12px;
+      font-size: 14px;
       line-height: 1.5;
       font-weight: italics;
   
