@@ -998,7 +998,7 @@ margin-bottom: 7px;
   }
   .card-pair-stick img {
   object-fit: cover;
-    object-position: 70% 30%
+    object-position: 65% 35%
 }
   .guide-controls {
     width: calc(100% - 30px)
