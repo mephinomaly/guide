@@ -1000,6 +1000,8 @@ margin-bottom: 7px;
   object-fit: cover;
     object-position: 50% 35%
 }
-
+  .guide-controls {
+    width: calc(100% - 24px)
+  }
 }
 
