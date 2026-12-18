@@ -998,7 +998,7 @@ margin-bottom: 7px;
   }
   .card-pair-stick img {
   object-fit: cover;
-    object-position: center top
+    object-position: 50% 35%
 }
 
 }
