@@ -979,7 +979,11 @@ margin-bottom: 7px;
 /* tablets */
 @media screen and (min-width: 601px) and (max-width: 1024px) {
    .story-card {
-    grid-template-columns: 45% minmax(0, 1fr)
+    grid-template-columns: 43% minmax(0, 1fr);
+      display: grid;
+  grid-template-rows: auto;
+  gap: 0;
+  padding: 0
   }
   .story-content {
     padding: 10px;
