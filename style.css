@@ -11,18 +11,25 @@
   font-size: 12px;
   box-sizing: border-box;
   margin-top: 8px;
-  padding: 12px
+  padding: 12px;
+  background-color: #dccae8;
+  border: 1px solid #bc9ec1;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.6
 }
 
 .rei-pointers-info {
-  color: #47266e
+  color: #47266e;
+  white-space: pre-line
 }
 .rei-pointers-dropdown[hidden] {
   display: none
 }
 .story-card > .rei-pointers.dropdown {
   grid-column: 2;
-  width: calc(100% - 28px)
+  width: calc(100% - 28px);
+  margin: 0 14px 12px
 }
 
 .story-summary b {
