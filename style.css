@@ -1001,7 +1001,7 @@ margin-bottom: 7px;
     object-position: 50% 35%
 }
   .guide-controls {
-    width: calc(100% - 24px)
+    width: calc(100% - 30px)
   }
 }
 
