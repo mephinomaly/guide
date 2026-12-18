@@ -283,14 +283,39 @@ content.appendChild(
   translationButton.href = story.translationUrl || "#";
   translationButton.target = "_blank";
   translationButton.rel = "noopener noreferrer";
-  const pointersButton = document.createElement("a");
-  pointersButton.className = "nav-link";
-  pointersButton.textContent = "Rei Pointers";
-  pointersButton.href = story.reiPointersUrl || "#";
-   links.appendChild(pointersButton);
+
+  /*rei pointers*/
+  const pointersButton = document.createElement("button");
+  pointersButton.type = "button";
+  pointersButton.className = "nav-link rei-pointers-button"l
+  pointersButton.textContent = "Rei Pointers +";
+  pointersButton.setAttribute("aria-expanded", "false");
+  const pointersDropdown = createElement(
+    "div",
+    "rei-pointers-dropdown"
+    );
+  pointersDropdown.hidden = true;
+  const pointersInfo = createElement (
+    "div",
+    "rei-pointers-info"
+    );
+  pointersInfo.textContent = story.reiPointers || "Rei Pointers TBA";
+  pointersDropdown.appendChild(pointersInfo);
+  pointersButton.addEventListener("click", () => {
+    const isOpen = pointersDropdown.hidden;
+    pointersDropdown.hidden = !isOpen;
+    pointersButton.textContent = isOpen
+    ? "Rei Pointers -"
+      : "Rei Pointers +";
+    pointersButton.setAttribute (
+      "aria-expanded",
+      String(isOpen)
+      );
+  });
+  links.appendChild(pointersButton);
   links.appendChild(translationButton);
- 
   card.appendChild(links);
+  card.appendChild(pointersDropdown);
 
   return card;
 }
