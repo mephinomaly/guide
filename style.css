@@ -33,7 +33,7 @@
 .story-card > .rei-pointers-dropdown {
   grid-column: 2;
   width: calc(100% - 40px);
-  margin: 10 20px 16px;
+  margin: 10px 20px 16px;
   padding: 16px;
   box-sizing: border-box
 }
@@ -601,7 +601,7 @@ font-size: 10px;
 
   .story-card > .card-pair-wrapper {
     grid-column: 1;
-  grid-row: 1 / 4;
+  grid-row: 1 / 3;
   width: 100%;
   height: 100%;
   padding: 0;
@@ -887,7 +887,7 @@ margin-bottom: 7px;
       padding: 4px 10px;
       display: flex;
       align-items: center;
-      justify-content; center
+      justify-content: center
 }
 @media screen and (max-width: 600px) {
 .importance-chips .filter-chip > span {
