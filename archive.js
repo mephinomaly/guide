@@ -312,8 +312,9 @@ content.appendChild(
       String(isOpen)
       );
   });
-  links.appendChild(pointersButton);
   links.appendChild(translationButton);
+  links.appendChild(pointersButton);
+
   card.appendChild(links);
   card.appendChild(pointersDropdown);
 
