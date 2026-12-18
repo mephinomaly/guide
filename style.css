@@ -27,8 +27,7 @@
 .rei-pointers-dropdown[hidden] {
   display: none;
   margin: 12px;
-  margin-bottom: 12px;
-  margin-left: 12px
+  
 }
 .story-card > .rei-pointers.dropdown {
   grid-column: 2;
