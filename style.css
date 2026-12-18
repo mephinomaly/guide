@@ -492,19 +492,21 @@ font-size: 10px;
   font: inherit;
   font-size: 16px;
   color: #47266e;
-    margin: 0 0 5px
+    margin: 0 0 5px;
+  align-items: left
 }
 
 .pointer-section p {
   font: inherit;
   font-size: 12px;
   color: #60447d;
-  margin: 0
+  margin: 0;
+  align-items: left
 
 }
 .pointer-section {
   margin-bottom: 14px;
-  align-items: left
+  
 }
 
 /*search and filters*/
