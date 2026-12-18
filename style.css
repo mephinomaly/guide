@@ -30,7 +30,7 @@
   margin: 12px;
   
 }
-.story-card > .rei-pointers.dropdown {
+.story-card > .rei-pointers-dropdown {
   grid-column: 2;
   width: calc(100% - 40px);
   margin: 10 20px 16px;
