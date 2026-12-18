@@ -1,12 +1,22 @@
 
 /* rei pointers*/
 
-.rei-pointers-button
-.rei-pointers-dropdown 
+.rei-pointers-button {
+  cursor: pointer;
+  font-family: inherit
+}
+.rei-pointers-dropdown {
+  width: 100%;
+  color: #47266e;
+  font-size: 12px;
+  box-sizing: border-box;
+  margin-top: 8px;
+  padding: 12px
+}
+/*ff*/
 .rei-pointers-info
 .rei-pointers-dropdown[hidden]
-
-/* meow*/
+/*ruieh*/
 .story-summary b {
   font-size: 14px;
   color: #8c8c8c;
