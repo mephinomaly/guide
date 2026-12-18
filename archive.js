@@ -326,7 +326,7 @@ async function loadStories() {
     const response = await fetch("./data/stories.json");
 
     if (!response.ok) {
-      throw new Error("Could not load stories.json: " + response.status);
+      throw new Error("Error in stories.json. Please contact the site admin ASAP: " + response.status);
     }
 
     const data = await response.json();
