@@ -13,10 +13,18 @@
   margin-top: 8px;
   padding: 12px
 }
-/*ff*/
-.rei-pointers-info
-.rei-pointers-dropdown[hidden]
-/*ruieh*/
+
+.rei-pointers-info {
+  color: #47266e
+}
+.rei-pointers-dropdown[hidden] {
+  display: none
+}
+.story-card > .rei-pointers.dropdown {
+  grid-column: 2;
+  width: calc(100% - 28px)
+}
+
 .story-summary b {
   font-size: 14px;
   color: #8c8c8c;
