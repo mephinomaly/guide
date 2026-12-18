@@ -299,7 +299,7 @@ content.appendChild(
     "div",
     "rei-pointers-info"
     );
-  pointersInfo.textContent = story.reiPointers || "Rei Pointers TBA";
+  pointersInfo.innerHTML = story.reiPointers || "Rei Pointers TBA";
   pointersDropdown.appendChild(pointersInfo);
   pointersButton.addEventListener("click", () => {
     const isOpen = pointersDropdown.hidden;
