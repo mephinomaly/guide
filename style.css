@@ -22,15 +22,17 @@
 .rei-pointers-info {
   color: #47266e;
   white-space: pre-line;
-  gap: 12px
+  
 }
 .rei-pointers-dropdown[hidden] {
   display: none
 }
 .story-card > .rei-pointers.dropdown {
   grid-column: 2;
-  width: calc(100% - 28px);
-  margin: 0 14px 12px
+  width: calc(100% - 40px);
+  margin: 10 20px 16px;
+  padding: 16px;
+  box-sizing: border-box
 }
 
 .story-summary b {
